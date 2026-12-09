@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T08:40:58+07:00",
+  "fetchedAt": "2026-12-09T13:57:23+07:00",
   "timezone": "Asia/Jakarta",
   "status": "ok",
   "source": "BMKG — Data Prakiraan Cuaca Terbuka",
@@ -23,180 +23,164 @@
       "label": "Kota Adm. Jakarta Pusat / Kemayoran",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 08:00:00",
-          "t": 28,
-          "hu": 83,
-          "weather_desc": "Berawan",
-          "ws": 2.6,
-          "wd": "S"
-        },
-        {
-          "local_datetime": "2026-12-09 11:00:00",
-          "t": 29,
-          "hu": 82,
-          "weather_desc": "Hujan Ringan",
-          "ws": 2.3,
-          "wd": "NW"
-        },
-        {
           "local_datetime": "2026-12-09 14:00:00",
-          "t": 30,
-          "hu": 80,
-          "weather_desc": "Hujan Ringan",
-          "ws": 3.7,
-          "wd": "N"
+          "t": 29,
+          "hu": 79,
+          "weather_desc": "Berawan",
+          "ws": 1.3,
+          "wd": "SW"
         },
         {
           "local_datetime": "2026-12-09 17:00:00",
           "t": 29,
-          "hu": 79,
+          "hu": 81,
           "weather_desc": "Berawan",
-          "ws": 1.7,
-          "wd": "N"
+          "ws": 0.9,
+          "wd": "W"
         },
         {
           "local_datetime": "2026-12-09 20:00:00",
           "t": 28,
-          "hu": 87,
+          "hu": 89,
           "weather_desc": "Berawan",
-          "ws": 1.4,
-          "wd": "N"
+          "ws": 2.5,
+          "wd": "SE"
         },
         {
           "local_datetime": "2026-12-09 23:00:00",
           "t": 27,
-          "hu": 89,
+          "hu": 92,
           "weather_desc": "Berawan",
-          "ws": 0.2,
-          "wd": "E"
+          "ws": 2.2,
+          "wd": "SE"
         },
         {
           "local_datetime": "2026-12-10 02:00:00",
           "t": 26,
           "hu": 93,
-          "weather_desc": "Cerah Berawan",
-          "ws": 3.6,
-          "wd": "E"
+          "weather_desc": "Berawan",
+          "ws": 1,
+          "wd": "SW"
         },
         {
           "local_datetime": "2026-12-10 05:00:00",
-          "t": 26,
+          "t": 25,
           "hu": 95,
-          "weather_desc": "Cerah",
-          "ws": 2.6,
-          "wd": "SE"
+          "weather_desc": "Hujan Ringan",
+          "ws": 2,
+          "wd": "NE"
         },
         {
           "local_datetime": "2026-12-10 08:00:00",
-          "t": 28,
-          "hu": 82,
+          "t": 29,
+          "hu": 74,
           "weather_desc": "Cerah Berawan",
-          "ws": 3.1,
-          "wd": "E"
+          "ws": 2.8,
+          "wd": "N"
         },
         {
           "local_datetime": "2026-12-10 11:00:00",
-          "t": 31,
-          "hu": 72,
-          "weather_desc": "Hujan Ringan",
-          "ws": 3.2,
+          "t": 30,
+          "hu": 71,
+          "weather_desc": "Cerah",
+          "ws": 7.8,
           "wd": "N"
         },
         {
           "local_datetime": "2026-12-10 14:00:00",
-          "t": 29,
-          "hu": 80,
-          "weather_desc": "Hujan Ringan",
-          "ws": 5.5,
-          "wd": "N"
+          "t": 30,
+          "hu": 74,
+          "weather_desc": "Cerah Berawan",
+          "ws": 3.8,
+          "wd": "NW"
         },
         {
           "local_datetime": "2026-12-10 17:00:00",
-          "t": 28,
-          "hu": 83,
-          "weather_desc": "Berawan",
-          "ws": 2.5,
-          "wd": "S"
+          "t": 27,
+          "hu": 88,
+          "weather_desc": "Hujan Ringan",
+          "ws": 2,
+          "wd": "SE"
         },
         {
           "local_datetime": "2026-12-10 20:00:00",
           "t": 26,
-          "hu": 90,
+          "hu": 94,
           "weather_desc": "Berawan",
-          "ws": 2.3,
-          "wd": "S"
+          "ws": 2.8,
+          "wd": "SE"
         },
         {
           "local_datetime": "2026-12-10 23:00:00",
-          "t": 26,
-          "hu": 93,
+          "t": 25,
+          "hu": 95,
           "weather_desc": "Berawan",
-          "ws": 3.5,
+          "ws": 2.3,
           "wd": "S"
         },
         {
           "local_datetime": "2026-12-11 02:00:00",
           "t": 25,
           "hu": 95,
-          "weather_desc": "Hujan Ringan",
-          "ws": 3.1,
-          "wd": "SE"
-        },
-        {
-          "local_datetime": "2026-12-11 05:00:00",
-          "t": 25,
-          "hu": 95,
-          "weather_desc": "Cerah",
+          "weather_desc": "Berawan",
           "ws": 1.4,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 08:00:00",
-          "t": 27,
-          "hu": 85,
+          "local_datetime": "2026-12-11 05:00:00",
+          "t": 25,
+          "hu": 94,
           "weather_desc": "Berawan",
-          "ws": 1.9,
+          "ws": 0.8,
+          "wd": "S"
+        },
+        {
+          "local_datetime": "2026-12-11 08:00:00",
+          "t": 29,
+          "hu": 76,
+          "weather_desc": "Berawan",
+          "ws": 0.8,
           "wd": "S"
         },
         {
           "local_datetime": "2026-12-11 11:00:00",
-          "t": 30,
-          "hu": 73,
+          "t": 31,
+          "hu": 70,
           "weather_desc": "Berawan",
-          "ws": 5.5,
-          "wd": "NW"
+          "ws": 7.2,
+          "wd": "N"
         },
         {
           "local_datetime": "2026-12-11 14:00:00",
-          "t": 30,
-          "hu": 71,
-          "weather_desc": "Hujan Ringan",
-          "ws": 5.5,
-          "wd": "NW"
+          "t": 29,
+          "hu": 75,
+          "weather_desc": "Berawan",
+          "ws": 7.2,
+          "wd": "N"
         },
         {
           "local_datetime": "2026-12-11 17:00:00",
           "t": 27,
-          "hu": 86,
-          "weather_desc": "Hujan Ringan",
-          "ws": 3.2,
-          "wd": "SE"
+          "hu": 88,
+          "weather_desc": "Berawan",
+          "ws": 3,
+          "wd": "E"
         },
         {
           "local_datetime": "2026-12-11 20:00:00",
           "t": 26,
-          "hu": 93,
+          "hu": 90,
           "weather_desc": "Berawan",
-          "ws": 3.2,
-          "wd": "SE"
+          "ws": 3,
+          "wd": "E"
         },
         {
           "local_datetime": "2026-12-11 23:00:00",
           "t": 26,
           "hu": 93,
-          "weather_desc": "Cerah",
-          "ws": 2.4,
-          "wd": "SE"
+          "weather_desc": "Berawan",
+          "ws": 3.3,
+          "wd": "E"
         }
       ]
     },
@@ -212,95 +196,79 @@
       "label": "Kota Adm. Jakarta Utara / Penjaringan",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 09:00:00",
-          "t": 30,
-          "hu": 71,
-          "weather_desc": "Berawan",
-          "ws": 6.9,
-          "wd": "NW"
-        },
-        {
-          "local_datetime": "2026-12-09 12:00:00",
+          "local_datetime": "2026-12-09 14:00:00",
           "t": 29,
           "hu": 78,
-          "weather_desc": "Berawan",
-          "ws": 5.1,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-09 15:00:00",
-          "t": 29,
-          "hu": 77,
           "weather_desc": "Berawan",
           "ws": 0.4,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-09 18:00:00",
-          "t": 28,
-          "hu": 82,
+          "local_datetime": "2026-12-09 17:00:00",
+          "t": 29,
+          "hu": 78,
           "weather_desc": "Berawan",
           "ws": 7,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-09 21:00:00",
+          "local_datetime": "2026-12-09 20:00:00",
           "t": 28,
-          "hu": 86,
+          "hu": 84,
           "weather_desc": "Berawan",
           "ws": 4.9,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 00:00:00",
-          "t": 27,
-          "hu": 88,
+          "local_datetime": "2026-12-09 23:00:00",
+          "t": 28,
+          "hu": 89,
           "weather_desc": "Berawan",
           "ws": 3.7,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 03:00:00",
-          "t": 26,
-          "hu": 91,
+          "local_datetime": "2026-12-10 02:00:00",
+          "t": 27,
+          "hu": 90,
           "weather_desc": "Berawan",
           "ws": 6.2,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 06:00:00",
-          "t": 26,
-          "hu": 89,
+          "local_datetime": "2026-12-10 05:00:00",
+          "t": 25,
+          "hu": 92,
           "weather_desc": "Hujan Ringan",
           "ws": 5.4,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 09:00:00",
-          "t": 29,
-          "hu": 72,
+          "local_datetime": "2026-12-10 08:00:00",
+          "t": 28,
+          "hu": 75,
           "weather_desc": "Cerah",
           "ws": 3.4,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 12:00:00",
-          "t": 30,
+          "local_datetime": "2026-12-10 11:00:00",
+          "t": 29,
           "hu": 74,
           "weather_desc": "Cerah",
           "ws": 10.1,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 15:00:00",
-          "t": 29,
-          "hu": 78,
-          "weather_desc": "Berawan",
+          "local_datetime": "2026-12-10 14:00:00",
+          "t": 30,
+          "hu": 75,
+          "weather_desc": "Cerah Berawan",
           "ws": 6.6,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 18:00:00",
+          "local_datetime": "2026-12-10 17:00:00",
           "t": 27,
           "hu": 84,
           "weather_desc": "Hujan Ringan",
@@ -308,75 +276,83 @@
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 21:00:00",
+          "local_datetime": "2026-12-10 20:00:00",
           "t": 26,
-          "hu": 92,
+          "hu": 91,
           "weather_desc": "Berawan",
           "ws": 9.5,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 00:00:00",
+          "local_datetime": "2026-12-10 23:00:00",
           "t": 26,
-          "hu": 91,
+          "hu": 92,
           "weather_desc": "Berawan",
           "ws": 4.4,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 03:00:00",
+          "local_datetime": "2026-12-11 02:00:00",
           "t": 26,
-          "hu": 90,
+          "hu": 92,
           "weather_desc": "Berawan",
           "ws": 6,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 06:00:00",
+          "local_datetime": "2026-12-11 05:00:00",
           "t": 26,
-          "hu": 89,
+          "hu": 91,
           "weather_desc": "Berawan",
           "ws": 5.8,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 09:00:00",
+          "local_datetime": "2026-12-11 08:00:00",
+          "t": 29,
+          "hu": 76,
+          "weather_desc": "Berawan",
+          "ws": 5.8,
+          "wd": "SE"
+        },
+        {
+          "local_datetime": "2026-12-11 11:00:00",
           "t": 30,
           "hu": 73,
           "weather_desc": "Berawan",
-          "ws": 5.8,
-          "wd": "SE"
+          "ws": 12.6,
+          "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-11 12:00:00",
-          "t": 30,
-          "hu": 72,
+          "local_datetime": "2026-12-11 14:00:00",
+          "t": 29,
+          "hu": 76,
           "weather_desc": "Berawan",
           "ws": 12.6,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-11 15:00:00",
-          "t": 28,
-          "hu": 78,
-          "weather_desc": "Berawan",
-          "ws": 12.6,
-          "wd": "NW"
-        },
-        {
-          "local_datetime": "2026-12-11 18:00:00",
+          "local_datetime": "2026-12-11 17:00:00",
           "t": 27,
-          "hu": 86,
+          "hu": 84,
           "weather_desc": "Berawan",
           "ws": 5.9,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 21:00:00",
+          "local_datetime": "2026-12-11 20:00:00",
           "t": 27,
-          "hu": 88,
+          "hu": 87,
           "weather_desc": "Berawan",
           "ws": 5.9,
+          "wd": "E"
+        },
+        {
+          "local_datetime": "2026-12-11 23:00:00",
+          "t": 27,
+          "hu": 90,
+          "weather_desc": "Berawan",
+          "ws": 9.3,
           "wd": "E"
         }
       ]
@@ -393,47 +369,31 @@
       "label": "Kota Adm. Jakarta Barat / Cengkareng Barat",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 09:00:00",
-          "t": 31,
-          "hu": 68,
-          "weather_desc": "Berawan",
-          "ws": 1.9,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-09 12:00:00",
+          "local_datetime": "2026-12-09 14:00:00",
           "t": 30,
-          "hu": 73,
-          "weather_desc": "Berawan",
-          "ws": 9.1,
-          "wd": "NE"
-        },
-        {
-          "local_datetime": "2026-12-09 15:00:00",
-          "t": 30,
-          "hu": 75,
+          "hu": 76,
           "weather_desc": "Hujan Ringan",
           "ws": 3.5,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-09 18:00:00",
+          "local_datetime": "2026-12-09 17:00:00",
           "t": 28,
-          "hu": 85,
+          "hu": 81,
           "weather_desc": "Berawan",
           "ws": 4.3,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-09 21:00:00",
+          "local_datetime": "2026-12-09 20:00:00",
           "t": 27,
-          "hu": 89,
+          "hu": 87,
           "weather_desc": "Berawan",
           "ws": 1.5,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-10 00:00:00",
+          "local_datetime": "2026-12-09 23:00:00",
           "t": 27,
           "hu": 92,
           "weather_desc": "Berawan",
@@ -441,7 +401,7 @@
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-10 03:00:00",
+          "local_datetime": "2026-12-10 02:00:00",
           "t": 26,
           "hu": 94,
           "weather_desc": "Berawan",
@@ -449,47 +409,47 @@
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 06:00:00",
-          "t": 26,
-          "hu": 90,
+          "local_datetime": "2026-12-10 05:00:00",
+          "t": 25,
+          "hu": 94,
           "weather_desc": "Hujan Ringan",
           "ws": 2.8,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 09:00:00",
-          "t": 30,
-          "hu": 69,
+          "local_datetime": "2026-12-10 08:00:00",
+          "t": 29,
+          "hu": 73,
           "weather_desc": "Cerah Berawan",
           "ws": 4.3,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 12:00:00",
+          "local_datetime": "2026-12-10 11:00:00",
           "t": 30,
-          "hu": 71,
-          "weather_desc": "Cerah Berawan",
+          "hu": 70,
+          "weather_desc": "Cerah",
           "ws": 7.2,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 15:00:00",
-          "t": 29,
-          "hu": 75,
-          "weather_desc": "Berawan",
+          "local_datetime": "2026-12-10 14:00:00",
+          "t": 30,
+          "hu": 71,
+          "weather_desc": "Cerah Berawan",
           "ws": 4,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 18:00:00",
-          "t": 26,
-          "hu": 90,
+          "local_datetime": "2026-12-10 17:00:00",
+          "t": 27,
+          "hu": 86,
           "weather_desc": "Hujan Ringan",
           "ws": 4.6,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-10 21:00:00",
+          "local_datetime": "2026-12-10 20:00:00",
           "t": 25,
           "hu": 95,
           "weather_desc": "Berawan",
@@ -497,7 +457,7 @@
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 00:00:00",
+          "local_datetime": "2026-12-10 23:00:00",
           "t": 25,
           "hu": 95,
           "weather_desc": "Berawan",
@@ -505,31 +465,31 @@
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 03:00:00",
+          "local_datetime": "2026-12-11 02:00:00",
           "t": 25,
-          "hu": 95,
+          "hu": 96,
           "weather_desc": "Berawan",
           "ws": 1,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 06:00:00",
-          "t": 26,
-          "hu": 91,
+          "local_datetime": "2026-12-11 05:00:00",
+          "t": 25,
+          "hu": 95,
           "weather_desc": "Berawan",
           "ws": 2.2,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 09:00:00",
-          "t": 31,
-          "hu": 70,
+          "local_datetime": "2026-12-11 08:00:00",
+          "t": 30,
+          "hu": 74,
           "weather_desc": "Hujan Ringan",
           "ws": 2.2,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 12:00:00",
+          "local_datetime": "2026-12-11 11:00:00",
           "t": 31,
           "hu": 69,
           "weather_desc": "Hujan Ringan",
@@ -537,28 +497,36 @@
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-11 15:00:00",
-          "t": 28,
-          "hu": 83,
+          "local_datetime": "2026-12-11 14:00:00",
+          "t": 30,
+          "hu": 74,
           "weather_desc": "Berawan",
           "ws": 5.7,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-11 18:00:00",
-          "t": 26,
-          "hu": 89,
+          "local_datetime": "2026-12-11 17:00:00",
+          "t": 27,
+          "hu": 88,
           "weather_desc": "Berawan",
           "ws": 3.8,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 21:00:00",
-          "t": 26,
+          "local_datetime": "2026-12-11 20:00:00",
+          "t": 27,
           "hu": 90,
-          "weather_desc": "Berawan",
+          "weather_desc": "Cerah Berawan",
           "ws": 3.8,
           "wd": "E"
+        },
+        {
+          "local_datetime": "2026-12-11 23:00:00",
+          "t": 26,
+          "hu": 92,
+          "weather_desc": "Berawan",
+          "ws": 2.6,
+          "wd": "SE"
         }
       ]
     },
@@ -574,55 +542,39 @@
       "label": "Kota Adm. Jakarta Selatan / Tebet Timur",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 09:00:00",
-          "t": 31,
-          "hu": 69,
-          "weather_desc": "Berawan",
-          "ws": 4.2,
-          "wd": "NW"
-        },
-        {
-          "local_datetime": "2026-12-09 12:00:00",
+          "local_datetime": "2026-12-09 14:00:00",
           "t": 29,
           "hu": 80,
-          "weather_desc": "Hujan Ringan",
-          "ws": 3.1,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-09 15:00:00",
-          "t": 29,
-          "hu": 79,
           "weather_desc": "Hujan Ringan",
           "ws": 1.3,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-09 18:00:00",
+          "local_datetime": "2026-12-09 17:00:00",
           "t": 28,
-          "hu": 85,
+          "hu": 82,
           "weather_desc": "Berawan",
           "ws": 0.9,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-09 21:00:00",
+          "local_datetime": "2026-12-09 20:00:00",
           "t": 27,
-          "hu": 93,
+          "hu": 92,
           "weather_desc": "Berawan",
           "ws": 2.5,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 00:00:00",
+          "local_datetime": "2026-12-09 23:00:00",
           "t": 26,
-          "hu": 95,
+          "hu": 94,
           "weather_desc": "Berawan",
           "ws": 2.2,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 03:00:00",
+          "local_datetime": "2026-12-10 02:00:00",
           "t": 26,
           "hu": 96,
           "weather_desc": "Berawan",
@@ -630,55 +582,55 @@
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-10 06:00:00",
-          "t": 25,
-          "hu": 92,
+          "local_datetime": "2026-12-10 05:00:00",
+          "t": 24,
+          "hu": 95,
           "weather_desc": "Cerah Berawan",
           "ws": 2,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 09:00:00",
-          "t": 30,
-          "hu": 70,
-          "weather_desc": "Cerah Berawan",
+          "local_datetime": "2026-12-10 08:00:00",
+          "t": 29,
+          "hu": 74,
+          "weather_desc": "Berawan",
           "ws": 2.8,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 12:00:00",
-          "t": 30,
-          "hu": 72,
+          "local_datetime": "2026-12-10 11:00:00",
+          "t": 31,
+          "hu": 69,
           "weather_desc": "Cerah",
           "ws": 7.8,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 15:00:00",
-          "t": 29,
-          "hu": 78,
+          "local_datetime": "2026-12-10 14:00:00",
+          "t": 30,
+          "hu": 76,
           "weather_desc": "Hujan Ringan",
           "ws": 3.8,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 18:00:00",
+          "local_datetime": "2026-12-10 17:00:00",
           "t": 26,
-          "hu": 92,
+          "hu": 91,
           "weather_desc": "Hujan Ringan",
           "ws": 2,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 21:00:00",
+          "local_datetime": "2026-12-10 20:00:00",
           "t": 25,
-          "hu": 96,
+          "hu": 95,
           "weather_desc": "Hujan Ringan",
           "ws": 2.8,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 00:00:00",
+          "local_datetime": "2026-12-10 23:00:00",
           "t": 25,
           "hu": 96,
           "weather_desc": "Berawan",
@@ -686,59 +638,67 @@
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 03:00:00",
+          "local_datetime": "2026-12-11 02:00:00",
           "t": 25,
-          "hu": 96,
+          "hu": 97,
           "weather_desc": "Berawan",
           "ws": 1.4,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 06:00:00",
-          "t": 26,
-          "hu": 93,
+          "local_datetime": "2026-12-11 05:00:00",
+          "t": 25,
+          "hu": 97,
           "weather_desc": "Berawan",
           "ws": 0.8,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 09:00:00",
-          "t": 30,
-          "hu": 71,
+          "local_datetime": "2026-12-11 08:00:00",
+          "t": 29,
+          "hu": 75,
           "weather_desc": "Berawan",
           "ws": 0.8,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 12:00:00",
+          "local_datetime": "2026-12-11 11:00:00",
           "t": 32,
-          "hu": 68,
+          "hu": 67,
           "weather_desc": "Berawan",
           "ws": 7.2,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 15:00:00",
-          "t": 26,
-          "hu": 88,
+          "local_datetime": "2026-12-11 14:00:00",
+          "t": 29,
+          "hu": 77,
           "weather_desc": "Hujan Ringan",
           "ws": 7.2,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 18:00:00",
+          "local_datetime": "2026-12-11 17:00:00",
           "t": 26,
-          "hu": 92,
+          "hu": 91,
           "weather_desc": "Hujan Ringan",
           "ws": 3,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 21:00:00",
+          "local_datetime": "2026-12-11 20:00:00",
           "t": 26,
-          "hu": 93,
+          "hu": 92,
           "weather_desc": "Berawan",
           "ws": 3,
+          "wd": "E"
+        },
+        {
+          "local_datetime": "2026-12-11 23:00:00",
+          "t": 26,
+          "hu": 94,
+          "weather_desc": "Berawan",
+          "ws": 3.3,
           "wd": "E"
         }
       ]
@@ -755,55 +715,39 @@
       "label": "Kota Adm. Jakarta Timur / Pisangan Baru",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 09:00:00",
-          "t": 31,
-          "hu": 70,
-          "weather_desc": "Berawan",
-          "ws": 4.2,
-          "wd": "NW"
-        },
-        {
-          "local_datetime": "2026-12-09 12:00:00",
+          "local_datetime": "2026-12-09 14:00:00",
           "t": 29,
-          "hu": 81,
-          "weather_desc": "Hujan Ringan",
-          "ws": 3.1,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-09 15:00:00",
-          "t": 30,
-          "hu": 79,
+          "hu": 80,
           "weather_desc": "Berawan",
           "ws": 1.3,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-09 18:00:00",
+          "local_datetime": "2026-12-09 17:00:00",
           "t": 28,
-          "hu": 85,
+          "hu": 83,
           "weather_desc": "Berawan",
           "ws": 0.9,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-09 21:00:00",
+          "local_datetime": "2026-12-09 20:00:00",
           "t": 27,
-          "hu": 93,
+          "hu": 91,
           "weather_desc": "Berawan",
           "ws": 2.5,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 00:00:00",
-          "t": 26,
-          "hu": 95,
+          "local_datetime": "2026-12-09 23:00:00",
+          "t": 27,
+          "hu": 94,
           "weather_desc": "Berawan",
           "ws": 2.2,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 03:00:00",
+          "local_datetime": "2026-12-10 02:00:00",
           "t": 26,
           "hu": 95,
           "weather_desc": "Berawan",
@@ -811,47 +755,47 @@
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-10 06:00:00",
-          "t": 25,
-          "hu": 92,
+          "local_datetime": "2026-12-10 05:00:00",
+          "t": 24,
+          "hu": 95,
           "weather_desc": "Cerah Berawan",
           "ws": 2,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 09:00:00",
-          "t": 30,
-          "hu": 71,
-          "weather_desc": "Cerah Berawan",
+          "local_datetime": "2026-12-10 08:00:00",
+          "t": 29,
+          "hu": 75,
+          "weather_desc": "Berawan",
           "ws": 2.8,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 12:00:00",
-          "t": 30,
-          "hu": 73,
+          "local_datetime": "2026-12-10 11:00:00",
+          "t": 31,
+          "hu": 70,
           "weather_desc": "Cerah",
           "ws": 7.8,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 15:00:00",
-          "t": 29,
-          "hu": 76,
+          "local_datetime": "2026-12-10 14:00:00",
+          "t": 30,
+          "hu": 75,
           "weather_desc": "Berawan",
           "ws": 3.8,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 18:00:00",
-          "t": 26,
-          "hu": 91,
+          "local_datetime": "2026-12-10 17:00:00",
+          "t": 27,
+          "hu": 90,
           "weather_desc": "Hujan Ringan",
           "ws": 2,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 21:00:00",
+          "local_datetime": "2026-12-10 20:00:00",
           "t": 25,
           "hu": 95,
           "weather_desc": "Hujan Ringan",
@@ -859,7 +803,7 @@
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 00:00:00",
+          "local_datetime": "2026-12-10 23:00:00",
           "t": 25,
           "hu": 96,
           "weather_desc": "Berawan",
@@ -867,7 +811,7 @@
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 03:00:00",
+          "local_datetime": "2026-12-11 02:00:00",
           "t": 25,
           "hu": 96,
           "weather_desc": "Berawan",
@@ -875,39 +819,47 @@
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 06:00:00",
-          "t": 26,
-          "hu": 92,
+          "local_datetime": "2026-12-11 05:00:00",
+          "t": 25,
+          "hu": 96,
           "weather_desc": "Berawan",
           "ws": 0.8,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 09:00:00",
-          "t": 30,
-          "hu": 71,
+          "local_datetime": "2026-12-11 08:00:00",
+          "t": 29,
+          "hu": 76,
           "weather_desc": "Berawan",
           "ws": 0.8,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 12:00:00",
+          "local_datetime": "2026-12-11 11:00:00",
           "t": 32,
-          "hu": 68,
+          "hu": 67,
           "weather_desc": "Berawan",
           "ws": 7.2,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 15:00:00",
-          "t": 27,
-          "hu": 84,
+          "local_datetime": "2026-12-11 14:00:00",
+          "t": 30,
+          "hu": 74,
           "weather_desc": "Berawan",
           "ws": 7.2,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 18:00:00",
+          "local_datetime": "2026-12-11 17:00:00",
+          "t": 26,
+          "hu": 90,
+          "weather_desc": "Berawan",
+          "ws": 3,
+          "wd": "E"
+        },
+        {
+          "local_datetime": "2026-12-11 20:00:00",
           "t": 26,
           "hu": 92,
           "weather_desc": "Berawan",
@@ -915,11 +867,11 @@
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 21:00:00",
+          "local_datetime": "2026-12-11 23:00:00",
           "t": 26,
-          "hu": 93,
+          "hu": 94,
           "weather_desc": "Berawan",
-          "ws": 3,
+          "ws": 3.3,
           "wd": "E"
         }
       ]
@@ -936,39 +888,23 @@
       "label": "Kota Bandung / Sukarasa",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 09:00:00",
-          "t": 27,
-          "hu": 68,
-          "weather_desc": "Cerah Berawan",
-          "ws": 7.4,
-          "wd": "SE"
-        },
-        {
-          "local_datetime": "2026-12-09 12:00:00",
-          "t": 25,
-          "hu": 80,
-          "weather_desc": "Hujan Petir",
-          "ws": 9.5,
-          "wd": "S"
-        },
-        {
-          "local_datetime": "2026-12-09 15:00:00",
-          "t": 24,
-          "hu": 84,
+          "local_datetime": "2026-12-09 14:00:00",
+          "t": 23,
+          "hu": 86,
           "weather_desc": "Hujan Petir",
           "ws": 22.7,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-09 18:00:00",
-          "t": 22,
-          "hu": 91,
+          "local_datetime": "2026-12-09 17:00:00",
+          "t": 23,
+          "hu": 88,
           "weather_desc": "Hujan Ringan",
           "ws": 3.3,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-09 21:00:00",
+          "local_datetime": "2026-12-09 20:00:00",
           "t": 22,
           "hu": 93,
           "weather_desc": "Berawan",
@@ -976,15 +912,15 @@
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 00:00:00",
+          "local_datetime": "2026-12-09 23:00:00",
           "t": 21,
           "hu": 92,
-          "weather_desc": "Cerah Berawan",
+          "weather_desc": "Berawan",
           "ws": 1.9,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 03:00:00",
+          "local_datetime": "2026-12-10 02:00:00",
           "t": 20,
           "hu": 92,
           "weather_desc": "Berawan",
@@ -992,39 +928,39 @@
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 06:00:00",
-          "t": 22,
-          "hu": 89,
+          "local_datetime": "2026-12-10 05:00:00",
+          "t": 20,
+          "hu": 93,
           "weather_desc": "Cerah Berawan",
           "ws": 1.6,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 09:00:00",
-          "t": 27,
-          "hu": 67,
+          "local_datetime": "2026-12-10 08:00:00",
+          "t": 26,
+          "hu": 73,
           "weather_desc": "Cerah Berawan",
           "ws": 5.6,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 12:00:00",
-          "t": 24,
-          "hu": 84,
+          "local_datetime": "2026-12-10 11:00:00",
+          "t": 27,
+          "hu": 70,
           "weather_desc": "Hujan Ringan",
           "ws": 6.7,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-10 15:00:00",
+          "local_datetime": "2026-12-10 14:00:00",
           "t": 24,
-          "hu": 86,
+          "hu": 88,
           "weather_desc": "Hujan Sedang",
           "ws": 35,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-10 18:00:00",
+          "local_datetime": "2026-12-10 17:00:00",
           "t": 22,
           "hu": 94,
           "weather_desc": "Hujan Ringan",
@@ -1032,76 +968,84 @@
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-10 21:00:00",
-          "t": 21,
-          "hu": 95,
+          "local_datetime": "2026-12-10 20:00:00",
+          "t": 22,
+          "hu": 94,
           "weather_desc": "Berawan",
           "ws": 0.6,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 00:00:00",
-          "t": 20,
-          "hu": 97,
+          "local_datetime": "2026-12-10 23:00:00",
+          "t": 21,
+          "hu": 96,
           "weather_desc": "Berawan",
           "ws": 1.7,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 03:00:00",
+          "local_datetime": "2026-12-11 02:00:00",
           "t": 20,
-          "hu": 95,
+          "hu": 96,
           "weather_desc": "Berawan",
           "ws": 1.3,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 06:00:00",
-          "t": 22,
-          "hu": 92,
+          "local_datetime": "2026-12-11 05:00:00",
+          "t": 20,
+          "hu": 94,
           "weather_desc": "Berawan",
           "ws": 4.1,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 09:00:00",
-          "t": 27,
-          "hu": 65,
+          "local_datetime": "2026-12-11 08:00:00",
+          "t": 26,
+          "hu": 70,
           "weather_desc": "Hujan Ringan",
           "ws": 4.1,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 12:00:00",
-          "t": 23,
-          "hu": 85,
+          "local_datetime": "2026-12-11 11:00:00",
+          "t": 24,
+          "hu": 80,
           "weather_desc": "Hujan Ringan",
           "ws": 4,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 15:00:00",
+          "local_datetime": "2026-12-11 14:00:00",
           "t": 25,
-          "hu": 78,
+          "hu": 79,
           "weather_desc": "Berawan",
           "ws": 4,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 18:00:00",
-          "t": 22,
-          "hu": 89,
+          "local_datetime": "2026-12-11 17:00:00",
+          "t": 23,
+          "hu": 87,
           "weather_desc": "Berawan",
           "ws": 1.1,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-11 21:00:00",
-          "t": 21,
-          "hu": 95,
+          "local_datetime": "2026-12-11 20:00:00",
+          "t": 22,
+          "hu": 93,
           "weather_desc": "Berawan",
           "ws": 1.1,
           "wd": "SW"
+        },
+        {
+          "local_datetime": "2026-12-11 23:00:00",
+          "t": 21,
+          "hu": 96,
+          "weather_desc": "Berawan",
+          "ws": 4,
+          "wd": "NE"
         }
       ]
     },
@@ -1117,39 +1061,23 @@
       "label": "Kota Bogor / Batu Tulis",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 09:00:00",
-          "t": 30,
-          "hu": 64,
-          "weather_desc": "Cerah",
-          "ws": 5.5,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-09 12:00:00",
-          "t": 28,
-          "hu": 82,
-          "weather_desc": "Hujan Petir",
-          "ws": 35.6,
-          "wd": "S"
-        },
-        {
-          "local_datetime": "2026-12-09 15:00:00",
+          "local_datetime": "2026-12-09 14:00:00",
           "t": 26,
-          "hu": 87,
+          "hu": 89,
           "weather_desc": "Hujan Petir",
           "ws": 32.8,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-09 18:00:00",
+          "local_datetime": "2026-12-09 17:00:00",
           "t": 25,
-          "hu": 95,
+          "hu": 93,
           "weather_desc": "Hujan Ringan",
           "ws": 3.7,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-09 21:00:00",
+          "local_datetime": "2026-12-09 20:00:00",
           "t": 24,
           "hu": 96,
           "weather_desc": "Berawan",
@@ -1157,47 +1085,47 @@
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 00:00:00",
+          "local_datetime": "2026-12-09 23:00:00",
           "t": 24,
-          "hu": 94,
+          "hu": 96,
           "weather_desc": "Berawan",
           "ws": 1.8,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 03:00:00",
+          "local_datetime": "2026-12-10 02:00:00",
           "t": 24,
-          "hu": 92,
+          "hu": 93,
           "weather_desc": "Berawan",
           "ws": 1,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 06:00:00",
+          "local_datetime": "2026-12-10 05:00:00",
           "t": 24,
           "hu": 90,
-          "weather_desc": "Cerah Berawan",
+          "weather_desc": "Berawan",
           "ws": 1.5,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-10 09:00:00",
-          "t": 28,
-          "hu": 74,
+          "local_datetime": "2026-12-10 08:00:00",
+          "t": 27,
+          "hu": 76,
           "weather_desc": "Cerah Berawan",
           "ws": 4.6,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 12:00:00",
+          "local_datetime": "2026-12-10 11:00:00",
           "t": 28,
-          "hu": 81,
+          "hu": 80,
           "weather_desc": "Hujan Ringan",
           "ws": 3.9,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 15:00:00",
+          "local_datetime": "2026-12-10 14:00:00",
           "t": 25,
           "hu": 94,
           "weather_desc": "Hujan Petir",
@@ -1205,7 +1133,7 @@
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-10 18:00:00",
+          "local_datetime": "2026-12-10 17:00:00",
           "t": 24,
           "hu": 97,
           "weather_desc": "Hujan Ringan",
@@ -1213,15 +1141,15 @@
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 21:00:00",
-          "t": 23,
+          "local_datetime": "2026-12-10 20:00:00",
+          "t": 24,
           "hu": 97,
           "weather_desc": "Hujan Ringan",
           "ws": 3.9,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 00:00:00",
+          "local_datetime": "2026-12-10 23:00:00",
           "t": 23,
           "hu": 96,
           "weather_desc": "Berawan",
@@ -1229,60 +1157,68 @@
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 03:00:00",
+          "local_datetime": "2026-12-11 02:00:00",
           "t": 22,
-          "hu": 93,
+          "hu": 95,
           "weather_desc": "Berawan",
           "ws": 2.6,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 06:00:00",
-          "t": 25,
-          "hu": 86,
-          "weather_desc": "Cerah Berawan",
+          "local_datetime": "2026-12-11 05:00:00",
+          "t": 22,
+          "hu": 93,
+          "weather_desc": "Cerah",
           "ws": 3,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 09:00:00",
-          "t": 29,
+          "local_datetime": "2026-12-11 08:00:00",
+          "t": 28,
           "hu": 73,
           "weather_desc": "Hujan Ringan",
           "ws": 3,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 12:00:00",
-          "t": 29,
-          "hu": 75,
+          "local_datetime": "2026-12-11 11:00:00",
+          "t": 28,
+          "hu": 78,
           "weather_desc": "Hujan Ringan",
           "ws": 3.1,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 15:00:00",
+          "local_datetime": "2026-12-11 14:00:00",
           "t": 25,
-          "hu": 96,
+          "hu": 94,
           "weather_desc": "Hujan Sedang",
           "ws": 3.1,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 18:00:00",
+          "local_datetime": "2026-12-11 17:00:00",
           "t": 24,
-          "hu": 98,
+          "hu": 97,
           "weather_desc": "Hujan Sedang",
           "ws": 1.3,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 21:00:00",
+          "local_datetime": "2026-12-11 20:00:00",
           "t": 24,
-          "hu": 96,
+          "hu": 97,
           "weather_desc": "Hujan Ringan",
           "ws": 1.3,
           "wd": "NE"
+        },
+        {
+          "local_datetime": "2026-12-11 23:00:00",
+          "t": 23,
+          "hu": 96,
+          "weather_desc": "Hujan Ringan",
+          "ws": 3,
+          "wd": "SE"
         }
       ]
     },
@@ -1298,108 +1234,92 @@
       "label": "Kota Bekasi / Bekasijaya",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 08:00:00",
-          "t": 28,
-          "hu": 82,
-          "weather_desc": "Berawan",
-          "ws": 3,
-          "wd": "S"
-        },
-        {
-          "local_datetime": "2026-12-09 11:00:00",
-          "t": 29,
-          "hu": 78,
-          "weather_desc": "Hujan Ringan",
-          "ws": 0.3,
-          "wd": "SW"
-        },
-        {
           "local_datetime": "2026-12-09 14:00:00",
-          "t": 29,
+          "t": 30,
           "hu": 78,
           "weather_desc": "Hujan Ringan",
-          "ws": 2.8,
-          "wd": "W"
+          "ws": 1.7,
+          "wd": "NW"
         },
         {
           "local_datetime": "2026-12-09 17:00:00",
           "t": 28,
-          "hu": 85,
-          "weather_desc": "Berawan",
-          "ws": 4.3,
-          "wd": "NE"
+          "hu": 88,
+          "weather_desc": "Hujan Ringan",
+          "ws": 1.5,
+          "wd": "N"
         },
         {
           "local_datetime": "2026-12-09 20:00:00",
-          "t": 27,
-          "hu": 94,
+          "t": 26,
+          "hu": 95,
           "weather_desc": "Berawan",
-          "ws": 3.3,
-          "wd": "NE"
+          "ws": 2.7,
+          "wd": "SE"
         },
         {
           "local_datetime": "2026-12-09 23:00:00",
           "t": 26,
           "hu": 96,
           "weather_desc": "Berawan",
-          "ws": 0.1,
-          "wd": "N"
+          "ws": 1.3,
+          "wd": "SE"
         },
         {
           "local_datetime": "2026-12-10 02:00:00",
           "t": 26,
           "hu": 97,
-          "weather_desc": "Cerah Berawan",
-          "ws": 3.6,
-          "wd": "E"
+          "weather_desc": "Berawan",
+          "ws": 1.6,
+          "wd": "W"
         },
         {
           "local_datetime": "2026-12-10 05:00:00",
-          "t": 25,
-          "hu": 98,
-          "weather_desc": "Cerah",
-          "ws": 3.9,
-          "wd": "E"
+          "t": 24,
+          "hu": 97,
+          "weather_desc": "Hujan Ringan",
+          "ws": 1.9,
+          "wd": "NE"
         },
         {
           "local_datetime": "2026-12-10 08:00:00",
-          "t": 28,
-          "hu": 82,
-          "weather_desc": "Cerah Berawan",
-          "ws": 3.9,
-          "wd": "E"
+          "t": 29,
+          "hu": 76,
+          "weather_desc": "Berawan",
+          "ws": 2.2,
+          "wd": "NE"
         },
         {
           "local_datetime": "2026-12-10 11:00:00",
-          "t": 32,
-          "hu": 67,
+          "t": 30,
+          "hu": 74,
           "weather_desc": "Hujan Ringan",
-          "ws": 3.3,
-          "wd": "NE"
+          "ws": 4.4,
+          "wd": "N"
         },
         {
           "local_datetime": "2026-12-10 14:00:00",
-          "t": 27,
-          "hu": 89,
+          "t": 29,
+          "hu": 81,
           "weather_desc": "Hujan Ringan",
-          "ws": 5.4,
-          "wd": "NE"
+          "ws": 26.1,
+          "wd": "SW"
         },
         {
           "local_datetime": "2026-12-10 17:00:00",
           "t": 26,
-          "hu": 92,
-          "weather_desc": "Berawan",
-          "ws": 5.4,
-          "wd": "S"
+          "hu": 94,
+          "weather_desc": "Hujan Ringan",
+          "ws": 1.7,
+          "wd": "SE"
         },
         {
           "local_datetime": "2026-12-10 20:00:00",
           "t": 25,
           "hu": 96,
-          "weather_desc": "Berawan",
-          "ws": 3.9,
-          "wd": "E"
+          "weather_desc": "Hujan Ringan",
+          "ws": 4,
+          "wd": "SE"
         },
         {
           "local_datetime": "2026-12-10 23:00:00",
@@ -1412,66 +1332,66 @@
         {
           "local_datetime": "2026-12-11 02:00:00",
           "t": 24,
-          "hu": 97,
+          "hu": 98,
           "weather_desc": "Berawan",
-          "ws": 5,
-          "wd": "E"
+          "ws": 2.3,
+          "wd": "SE"
         },
         {
           "local_datetime": "2026-12-11 05:00:00",
           "t": 24,
-          "hu": 97,
-          "weather_desc": "Cerah",
-          "ws": 2.2,
-          "wd": "E"
+          "hu": 98,
+          "weather_desc": "Berawan",
+          "ws": 2,
+          "wd": "SE"
         },
         {
           "local_datetime": "2026-12-11 08:00:00",
-          "t": 28,
-          "hu": 83,
-          "weather_desc": "Cerah Berawan",
-          "ws": 1.9,
-          "wd": "S"
+          "t": 29,
+          "hu": 76,
+          "weather_desc": "Hujan Ringan",
+          "ws": 2,
+          "wd": "SE"
         },
         {
           "local_datetime": "2026-12-11 11:00:00",
-          "t": 31,
-          "hu": 69,
-          "weather_desc": "Cerah Berawan",
-          "ws": 6.8,
-          "wd": "NW"
+          "t": 32,
+          "hu": 67,
+          "weather_desc": "Hujan Ringan",
+          "ws": 5.7,
+          "wd": "N"
         },
         {
           "local_datetime": "2026-12-11 14:00:00",
           "t": 30,
           "hu": 76,
           "weather_desc": "Hujan Ringan",
-          "ws": 6.8,
-          "wd": "NW"
+          "ws": 5.7,
+          "wd": "N"
         },
         {
           "local_datetime": "2026-12-11 17:00:00",
-          "t": 27,
-          "hu": 87,
+          "t": 26,
+          "hu": 93,
           "weather_desc": "Hujan Ringan",
-          "ws": 1,
-          "wd": "SE"
+          "ws": 1.6,
+          "wd": "NE"
         },
         {
           "local_datetime": "2026-12-11 20:00:00",
           "t": 26,
           "hu": 95,
           "weather_desc": "Berawan",
-          "ws": 1,
-          "wd": "SE"
+          "ws": 1.6,
+          "wd": "NE"
         },
         {
           "local_datetime": "2026-12-11 23:00:00",
           "t": 25,
-          "hu": 95,
-          "weather_desc": "Cerah Berawan",
-          "ws": 2.1,
-          "wd": "SE"
+          "hu": 94,
+          "weather_desc": "Berawan",
+          "ws": 3.8,
+          "wd": "E"
         }
       ]
     },
@@ -1487,55 +1407,39 @@
       "label": "Kota Surabaya / Karang Pilang",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 09:00:00",
-          "t": 34,
-          "hu": 53,
-          "weather_desc": "Cerah Berawan",
-          "ws": 4.2,
-          "wd": "NE"
-        },
-        {
-          "local_datetime": "2026-12-09 12:00:00",
-          "t": 35,
-          "hu": 46,
-          "weather_desc": "Cerah",
-          "ws": 9.8,
-          "wd": "NE"
-        },
-        {
-          "local_datetime": "2026-12-09 15:00:00",
-          "t": 30,
-          "hu": 72,
+          "local_datetime": "2026-12-09 14:00:00",
+          "t": 31,
+          "hu": 67,
           "weather_desc": "Hujan Ringan",
           "ws": 7.1,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-09 18:00:00",
+          "local_datetime": "2026-12-09 17:00:00",
           "t": 28,
-          "hu": 83,
+          "hu": 82,
           "weather_desc": "Hujan Ringan",
           "ws": 3.8,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-09 21:00:00",
+          "local_datetime": "2026-12-09 20:00:00",
           "t": 27,
-          "hu": 89,
+          "hu": 86,
           "weather_desc": "Hujan Ringan",
           "ws": 1.7,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-10 00:00:00",
+          "local_datetime": "2026-12-09 23:00:00",
           "t": 26,
-          "hu": 94,
+          "hu": 93,
           "weather_desc": "Berawan",
           "ws": 4.1,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 03:00:00",
+          "local_datetime": "2026-12-10 02:00:00",
           "t": 25,
           "hu": 95,
           "weather_desc": "Berawan",
@@ -1543,39 +1447,39 @@
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-10 06:00:00",
-          "t": 27,
-          "hu": 83,
+          "local_datetime": "2026-12-10 05:00:00",
+          "t": 25,
+          "hu": 93,
           "weather_desc": "Berawan",
           "ws": 3.6,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-10 09:00:00",
-          "t": 32,
-          "hu": 62,
-          "weather_desc": "Cerah",
+          "local_datetime": "2026-12-10 08:00:00",
+          "t": 31,
+          "hu": 66,
+          "weather_desc": "Cerah Berawan",
           "ws": 2.6,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 12:00:00",
+          "local_datetime": "2026-12-10 11:00:00",
           "t": 34,
-          "hu": 59,
+          "hu": 57,
           "weather_desc": "Cerah Berawan",
           "ws": 8.2,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 15:00:00",
-          "t": 29,
-          "hu": 76,
+          "local_datetime": "2026-12-10 14:00:00",
+          "t": 30,
+          "hu": 72,
           "weather_desc": "Udara Kabur",
           "ws": 5.7,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-10 18:00:00",
+          "local_datetime": "2026-12-10 17:00:00",
           "t": 26,
           "hu": 93,
           "weather_desc": "Hujan Ringan",
@@ -1583,76 +1487,84 @@
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-10 21:00:00",
+          "local_datetime": "2026-12-10 20:00:00",
           "t": 26,
-          "hu": 95,
+          "hu": 94,
           "weather_desc": "Berawan",
           "ws": 4.3,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-11 00:00:00",
+          "local_datetime": "2026-12-10 23:00:00",
           "t": 25,
-          "hu": 93,
+          "hu": 95,
           "weather_desc": "Berawan",
           "ws": 6.3,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-11 03:00:00",
-          "t": 24,
-          "hu": 94,
+          "local_datetime": "2026-12-11 02:00:00",
+          "t": 25,
+          "hu": 93,
           "weather_desc": "Berawan",
           "ws": 5.1,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-11 06:00:00",
-          "t": 27,
-          "hu": 83,
-          "weather_desc": "Cerah Berawan",
+          "local_datetime": "2026-12-11 05:00:00",
+          "t": 25,
+          "hu": 91,
+          "weather_desc": "Berawan",
           "ws": 3.3,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-11 09:00:00",
-          "t": 32,
-          "hu": 63,
-          "weather_desc": "Cerah Berawan",
-          "ws": 3.3,
-          "wd": "SW"
-        },
-        {
-          "local_datetime": "2026-12-11 12:00:00",
+          "local_datetime": "2026-12-11 08:00:00",
           "t": 31,
-          "hu": 67,
+          "hu": 66,
+          "weather_desc": "Cerah Berawan",
+          "ws": 3.3,
+          "wd": "SW"
+        },
+        {
+          "local_datetime": "2026-12-11 11:00:00",
+          "t": 34,
+          "hu": 57,
           "weather_desc": "Berawan",
           "ws": 8.3,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 15:00:00",
-          "t": 28,
-          "hu": 80,
+          "local_datetime": "2026-12-11 14:00:00",
+          "t": 29,
+          "hu": 78,
           "weather_desc": "Berawan",
           "ws": 8.3,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 18:00:00",
+          "local_datetime": "2026-12-11 17:00:00",
           "t": 28,
-          "hu": 87,
+          "hu": 84,
           "weather_desc": "Berawan",
           "ws": 2.8,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-11 21:00:00",
+          "local_datetime": "2026-12-11 20:00:00",
           "t": 25,
-          "hu": 97,
+          "hu": 98,
           "weather_desc": "Hujan Ringan",
           "ws": 2.8,
           "wd": "SW"
+        },
+        {
+          "local_datetime": "2026-12-11 23:00:00",
+          "t": 25,
+          "hu": 97,
+          "weather_desc": "Hujan Ringan",
+          "ws": 5.1,
+          "wd": "W"
         }
       ]
     },
@@ -1668,47 +1580,31 @@
       "label": "Kota Semarang / Miroto",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 09:00:00",
-          "t": 32,
-          "hu": 61,
-          "weather_desc": "Berawan",
-          "ws": 4.1,
-          "wd": "NE"
-        },
-        {
-          "local_datetime": "2026-12-09 12:00:00",
-          "t": 32,
-          "hu": 63,
-          "weather_desc": "Berawan",
-          "ws": 7.9,
-          "wd": "NW"
-        },
-        {
-          "local_datetime": "2026-12-09 15:00:00",
-          "t": 28,
-          "hu": 83,
+          "local_datetime": "2026-12-09 14:00:00",
+          "t": 31,
+          "hu": 68,
           "weather_desc": "Hujan Ringan",
           "ws": 7.7,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-09 18:00:00",
+          "local_datetime": "2026-12-09 17:00:00",
           "t": 27,
-          "hu": 89,
+          "hu": 88,
           "weather_desc": "Hujan Ringan",
           "ws": 7.5,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-09 21:00:00",
+          "local_datetime": "2026-12-09 20:00:00",
           "t": 27,
-          "hu": 91,
+          "hu": 90,
           "weather_desc": "Berawan",
           "ws": 4.4,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 00:00:00",
+          "local_datetime": "2026-12-09 23:00:00",
           "t": 26,
           "hu": 92,
           "weather_desc": "Berawan",
@@ -1716,63 +1612,63 @@
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 03:00:00",
-          "t": 25,
+          "local_datetime": "2026-12-10 02:00:00",
+          "t": 26,
           "hu": 93,
           "weather_desc": "Berawan",
           "ws": 3.4,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 06:00:00",
-          "t": 27,
-          "hu": 87,
+          "local_datetime": "2026-12-10 05:00:00",
+          "t": 26,
+          "hu": 92,
           "weather_desc": "Berawan",
           "ws": 4.3,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 09:00:00",
-          "t": 31,
-          "hu": 68,
-          "weather_desc": "Berawan",
+          "local_datetime": "2026-12-10 08:00:00",
+          "t": 30,
+          "hu": 74,
+          "weather_desc": "Cerah Berawan",
           "ws": 6.8,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 12:00:00",
-          "t": 29,
-          "hu": 79,
+          "local_datetime": "2026-12-10 11:00:00",
+          "t": 31,
+          "hu": 68,
           "weather_desc": "Cerah Berawan",
           "ws": 9.6,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 15:00:00",
+          "local_datetime": "2026-12-10 14:00:00",
           "t": 29,
-          "hu": 77,
+          "hu": 78,
           "weather_desc": "Hujan Ringan",
           "ws": 2.1,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 18:00:00",
-          "t": 26,
-          "hu": 92,
+          "local_datetime": "2026-12-10 17:00:00",
+          "t": 27,
+          "hu": 87,
           "weather_desc": "Berawan",
           "ws": 7.5,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 21:00:00",
-          "t": 25,
-          "hu": 93,
+          "local_datetime": "2026-12-10 20:00:00",
+          "t": 26,
+          "hu": 92,
           "weather_desc": "Berawan",
           "ws": 6,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 00:00:00",
+          "local_datetime": "2026-12-10 23:00:00",
           "t": 25,
           "hu": 94,
           "weather_desc": "Berawan",
@@ -1780,60 +1676,68 @@
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 03:00:00",
+          "local_datetime": "2026-12-11 02:00:00",
           "t": 25,
-          "hu": 94,
+          "hu": 95,
           "weather_desc": "Berawan",
           "ws": 3.7,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 06:00:00",
-          "t": 26,
-          "hu": 89,
-          "weather_desc": "Cerah Berawan",
-          "ws": 4.3,
-          "wd": "E"
-        },
-        {
-          "local_datetime": "2026-12-11 09:00:00",
-          "t": 30,
-          "hu": 72,
-          "weather_desc": "Berawan",
-          "ws": 4.3,
-          "wd": "E"
-        },
-        {
-          "local_datetime": "2026-12-11 12:00:00",
-          "t": 30,
-          "hu": 79,
-          "weather_desc": "Berawan",
-          "ws": 2.6,
-          "wd": "NW"
-        },
-        {
-          "local_datetime": "2026-12-11 15:00:00",
-          "t": 28,
-          "hu": 84,
-          "weather_desc": "Hujan Ringan",
-          "ws": 2.6,
-          "wd": "NW"
-        },
-        {
-          "local_datetime": "2026-12-11 18:00:00",
-          "t": 27,
-          "hu": 90,
-          "weather_desc": "Hujan Ringan",
-          "ws": 3.8,
-          "wd": "E"
-        },
-        {
-          "local_datetime": "2026-12-11 21:00:00",
-          "t": 26,
+          "local_datetime": "2026-12-11 05:00:00",
+          "t": 25,
           "hu": 93,
           "weather_desc": "Cerah Berawan",
+          "ws": 4.3,
+          "wd": "E"
+        },
+        {
+          "local_datetime": "2026-12-11 08:00:00",
+          "t": 29,
+          "hu": 76,
+          "weather_desc": "Cerah Berawan",
+          "ws": 4.3,
+          "wd": "E"
+        },
+        {
+          "local_datetime": "2026-12-11 11:00:00",
+          "t": 32,
+          "hu": 69,
+          "weather_desc": "Berawan",
+          "ws": 2.6,
+          "wd": "NW"
+        },
+        {
+          "local_datetime": "2026-12-11 14:00:00",
+          "t": 29,
+          "hu": 79,
+          "weather_desc": "Hujan Ringan",
+          "ws": 2.6,
+          "wd": "NW"
+        },
+        {
+          "local_datetime": "2026-12-11 17:00:00",
+          "t": 27,
+          "hu": 87,
+          "weather_desc": "Hujan Ringan",
           "ws": 3.8,
           "wd": "E"
+        },
+        {
+          "local_datetime": "2026-12-11 20:00:00",
+          "t": 27,
+          "hu": 92,
+          "weather_desc": "Cerah Berawan",
+          "ws": 3.8,
+          "wd": "E"
+        },
+        {
+          "local_datetime": "2026-12-11 23:00:00",
+          "t": 26,
+          "hu": 92,
+          "weather_desc": "Berawan",
+          "ws": 4.4,
+          "wd": "S"
         }
       ]
     },
@@ -1848,22 +1752,6 @@
       "timezone": "+0700",
       "label": "Kota Yogyakarta / Kricak",
       "forecast": [
-        {
-          "local_datetime": "2026-12-09 08:00:00",
-          "t": 30,
-          "hu": 74,
-          "weather_desc": "Cerah",
-          "ws": 6.3,
-          "wd": "S"
-        },
-        {
-          "local_datetime": "2026-12-09 11:00:00",
-          "t": 32,
-          "hu": 80,
-          "weather_desc": "Hujan Ringan",
-          "ws": 3.9,
-          "wd": "S"
-        },
         {
           "local_datetime": "2026-12-09 14:00:00",
           "t": 30,
@@ -2038,167 +1926,151 @@
       "label": "Kota Denpasar / Serangan",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 10:00:00",
-          "t": 32,
-          "hu": 66,
+          "local_datetime": "2026-12-09 15:00:00",
+          "t": 31,
+          "hu": 70,
           "weather_desc": "Cerah",
-          "ws": 12.2,
-          "wd": "E"
-        },
-        {
-          "local_datetime": "2026-12-09 13:00:00",
-          "t": 33,
-          "hu": 65,
-          "weather_desc": "Cerah",
-          "ws": 17.6,
-          "wd": "SE"
-        },
-        {
-          "local_datetime": "2026-12-09 16:00:00",
-          "t": 29,
-          "hu": 74,
-          "weather_desc": "Cerah Berawan",
           "ws": 9.5,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-09 19:00:00",
+          "local_datetime": "2026-12-09 18:00:00",
           "t": 28,
-          "hu": 91,
-          "weather_desc": "Cerah",
+          "hu": 90,
+          "weather_desc": "Cerah Berawan",
           "ws": 7.8,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-09 22:00:00",
+          "local_datetime": "2026-12-09 21:00:00",
           "t": 27,
-          "hu": 89,
+          "hu": 90,
           "weather_desc": "Cerah",
           "ws": 3.7,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 01:00:00",
+          "local_datetime": "2026-12-10 00:00:00",
           "t": 26,
           "hu": 88,
-          "weather_desc": "Cerah",
+          "weather_desc": "Cerah Berawan",
           "ws": 1.5,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 04:00:00",
+          "local_datetime": "2026-12-10 03:00:00",
           "t": 26,
-          "hu": 93,
+          "hu": 91,
           "weather_desc": "Cerah",
           "ws": 4.2,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-10 07:00:00",
-          "t": 29,
-          "hu": 81,
+          "local_datetime": "2026-12-10 06:00:00",
+          "t": 27,
+          "hu": 90,
           "weather_desc": "Cerah",
           "ws": 3,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-10 10:00:00",
+          "local_datetime": "2026-12-10 09:00:00",
           "t": 31,
-          "hu": 67,
-          "weather_desc": "Cerah",
+          "hu": 68,
+          "weather_desc": "Cerah Berawan",
           "ws": 6.9,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 13:00:00",
+          "local_datetime": "2026-12-10 12:00:00",
           "t": 33,
-          "hu": 69,
-          "weather_desc": "Cerah Berawan",
+          "hu": 67,
+          "weather_desc": "Cerah",
           "ws": 11.4,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 16:00:00",
-          "t": 30,
-          "hu": 77,
+          "local_datetime": "2026-12-10 15:00:00",
+          "t": 31,
+          "hu": 74,
           "weather_desc": "Cerah Berawan",
           "ws": 12,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 19:00:00",
-          "t": 28,
-          "hu": 91,
-          "weather_desc": "Berawan",
+          "local_datetime": "2026-12-10 18:00:00",
+          "t": 29,
+          "hu": 84,
+          "weather_desc": "Cerah Berawan",
           "ws": 6.4,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 22:00:00",
+          "local_datetime": "2026-12-10 21:00:00",
           "t": 27,
-          "hu": 91,
-          "weather_desc": "Berawan",
+          "hu": 92,
+          "weather_desc": "Cerah Berawan",
           "ws": 1.7,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 01:00:00",
-          "t": 26,
-          "hu": 94,
+          "local_datetime": "2026-12-11 00:00:00",
+          "t": 27,
+          "hu": 92,
           "weather_desc": "Berawan",
           "ws": 6.5,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-11 04:00:00",
+          "local_datetime": "2026-12-11 03:00:00",
           "t": 26,
-          "hu": 93,
+          "hu": 92,
           "weather_desc": "Berawan",
           "ws": 4.6,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-11 07:00:00",
-          "t": 28,
-          "hu": 84,
+          "local_datetime": "2026-12-11 06:00:00",
+          "t": 26,
+          "hu": 92,
           "weather_desc": "Berawan",
           "ws": 2.8,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-11 10:00:00",
-          "t": 30,
-          "hu": 73,
-          "weather_desc": "Cerah Berawan",
+          "local_datetime": "2026-12-11 09:00:00",
+          "t": 29,
+          "hu": 76,
+          "weather_desc": "Berawan",
           "ws": 2.8,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-11 13:00:00",
+          "local_datetime": "2026-12-11 12:00:00",
           "t": 31,
-          "hu": 69,
+          "hu": 70,
           "weather_desc": "Cerah",
           "ws": 8.6,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 16:00:00",
+          "local_datetime": "2026-12-11 15:00:00",
           "t": 30,
-          "hu": 74,
+          "hu": 72,
           "weather_desc": "Cerah",
           "ws": 8.6,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 19:00:00",
+          "local_datetime": "2026-12-11 18:00:00",
           "t": 28,
-          "hu": 84,
+          "hu": 79,
           "weather_desc": "Cerah Berawan",
           "ws": 5.9,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 22:00:00",
+          "local_datetime": "2026-12-11 21:00:00",
           "t": 27,
           "hu": 90,
           "weather_desc": "Berawan",
@@ -2219,55 +2091,39 @@
       "label": "Kota Makassar / Bontorannu",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 10:00:00",
-          "t": 30,
-          "hu": 75,
-          "weather_desc": "Cerah",
-          "ws": 7.3,
-          "wd": "W"
-        },
-        {
-          "local_datetime": "2026-12-09 13:00:00",
-          "t": 29,
-          "hu": 76,
-          "weather_desc": "Cerah",
-          "ws": 7.8,
-          "wd": "W"
-        },
-        {
-          "local_datetime": "2026-12-09 16:00:00",
-          "t": 26,
-          "hu": 91,
+          "local_datetime": "2026-12-09 15:00:00",
+          "t": 27,
+          "hu": 86,
           "weather_desc": "Hujan Ringan",
           "ws": 7,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-09 19:00:00",
+          "local_datetime": "2026-12-09 18:00:00",
           "t": 27,
-          "hu": 88,
+          "hu": 87,
           "weather_desc": "Cerah",
           "ws": 6.2,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-09 22:00:00",
+          "local_datetime": "2026-12-09 21:00:00",
           "t": 27,
-          "hu": 91,
+          "hu": 90,
           "weather_desc": "Cerah",
           "ws": 6.7,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 01:00:00",
+          "local_datetime": "2026-12-10 00:00:00",
           "t": 27,
-          "hu": 91,
-          "weather_desc": "Cerah Berawan",
+          "hu": 94,
+          "weather_desc": "Cerah",
           "ws": 6.9,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 04:00:00",
+          "local_datetime": "2026-12-10 03:00:00",
           "t": 27,
           "hu": 86,
           "weather_desc": "Cerah",
@@ -2275,31 +2131,31 @@
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 07:00:00",
-          "t": 28,
-          "hu": 82,
+          "local_datetime": "2026-12-10 06:00:00",
+          "t": 27,
+          "hu": 86,
           "weather_desc": "Cerah Berawan",
           "ws": 7.8,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 10:00:00",
+          "local_datetime": "2026-12-10 09:00:00",
           "t": 28,
           "hu": 80,
-          "weather_desc": "Cerah",
+          "weather_desc": "Cerah Berawan",
           "ws": 8.7,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 13:00:00",
+          "local_datetime": "2026-12-10 12:00:00",
           "t": 29,
-          "hu": 76,
-          "weather_desc": "Cerah Berawan",
+          "hu": 78,
+          "weather_desc": "Cerah",
           "ws": 9.7,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 16:00:00",
+          "local_datetime": "2026-12-10 15:00:00",
           "t": 29,
           "hu": 76,
           "weather_desc": "Berawan",
@@ -2307,23 +2163,23 @@
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 19:00:00",
+          "local_datetime": "2026-12-10 18:00:00",
           "t": 29,
-          "hu": 77,
+          "hu": 76,
           "weather_desc": "Berawan",
           "ws": 6.6,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 22:00:00",
-          "t": 28,
-          "hu": 81,
+          "local_datetime": "2026-12-10 21:00:00",
+          "t": 29,
+          "hu": 80,
           "weather_desc": "Berawan",
           "ws": 4.7,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 01:00:00",
+          "local_datetime": "2026-12-11 00:00:00",
           "t": 28,
           "hu": 85,
           "weather_desc": "Berawan",
@@ -2331,57 +2187,57 @@
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 04:00:00",
-          "t": 26,
-          "hu": 92,
+          "local_datetime": "2026-12-11 03:00:00",
+          "t": 27,
+          "hu": 89,
           "weather_desc": "Berawan",
           "ws": 8.8,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 07:00:00",
-          "t": 28,
-          "hu": 82,
+          "local_datetime": "2026-12-11 06:00:00",
+          "t": 27,
+          "hu": 88,
           "weather_desc": "Cerah Berawan",
           "ws": 4.7,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 10:00:00",
+          "local_datetime": "2026-12-11 09:00:00",
           "t": 28,
-          "hu": 79,
-          "weather_desc": "Cerah Berawan",
+          "hu": 78,
+          "weather_desc": "Berawan",
           "ws": 4.7,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 13:00:00",
+          "local_datetime": "2026-12-11 12:00:00",
           "t": 29,
           "hu": 76,
-          "weather_desc": "Berawan",
+          "weather_desc": "Cerah",
           "ws": 6.4,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-11 16:00:00",
+          "local_datetime": "2026-12-11 15:00:00",
           "t": 29,
-          "hu": 78,
+          "hu": 77,
           "weather_desc": "Cerah",
           "ws": 6.4,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-11 19:00:00",
-          "t": 27,
-          "hu": 87,
-          "weather_desc": "Cerah",
+          "local_datetime": "2026-12-11 18:00:00",
+          "t": 28,
+          "hu": 84,
+          "weather_desc": "Cerah Berawan",
           "ws": 4.6,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 22:00:00",
+          "local_datetime": "2026-12-11 21:00:00",
           "t": 27,
-          "hu": 89,
+          "hu": 88,
           "weather_desc": "Berawan",
           "ws": 4.6,
           "wd": "NE"
@@ -2400,23 +2256,7 @@
       "label": "Kota Medan / Pasar Baru",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 09:00:00",
-          "t": 29,
-          "hu": 79,
-          "weather_desc": "Cerah Berawan",
-          "ws": 1.1,
-          "wd": "W"
-        },
-        {
-          "local_datetime": "2026-12-09 12:00:00",
-          "t": 31,
-          "hu": 71,
-          "weather_desc": "Berawan",
-          "ws": 5.6,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-09 15:00:00",
+          "local_datetime": "2026-12-09 14:00:00",
           "t": 27,
           "hu": 88,
           "weather_desc": "Hujan Ringan",
@@ -2424,23 +2264,23 @@
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-09 18:00:00",
+          "local_datetime": "2026-12-09 17:00:00",
           "t": 26,
-          "hu": 96,
+          "hu": 93,
           "weather_desc": "Hujan Ringan",
           "ws": 2.9,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-09 21:00:00",
-          "t": 25,
+          "local_datetime": "2026-12-09 20:00:00",
+          "t": 26,
           "hu": 98,
-          "weather_desc": "Berawan",
+          "weather_desc": "Cerah Berawan",
           "ws": 3,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 00:00:00",
+          "local_datetime": "2026-12-09 23:00:00",
           "t": 25,
           "hu": 98,
           "weather_desc": "Berawan",
@@ -2448,63 +2288,63 @@
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-10 03:00:00",
+          "local_datetime": "2026-12-10 02:00:00",
           "t": 25,
           "hu": 98,
-          "weather_desc": "Berawan",
+          "weather_desc": "Cerah Berawan",
           "ws": 1.2,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 06:00:00",
-          "t": 25,
-          "hu": 97,
-          "weather_desc": "Berawan",
+          "local_datetime": "2026-12-10 05:00:00",
+          "t": 24,
+          "hu": 98,
+          "weather_desc": "Cerah Berawan",
           "ws": 2.6,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-10 09:00:00",
-          "t": 29,
-          "hu": 76,
+          "local_datetime": "2026-12-10 08:00:00",
+          "t": 28,
+          "hu": 84,
           "weather_desc": "Berawan",
           "ws": 1,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-10 12:00:00",
+          "local_datetime": "2026-12-10 11:00:00",
           "t": 31,
           "hu": 66,
-          "weather_desc": "Berawan",
+          "weather_desc": "Cerah Berawan",
           "ws": 4.3,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 15:00:00",
+          "local_datetime": "2026-12-10 14:00:00",
           "t": 30,
-          "hu": 77,
+          "hu": 76,
           "weather_desc": "Berawan",
           "ws": 4.8,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 18:00:00",
-          "t": 25,
-          "hu": 96,
+          "local_datetime": "2026-12-10 17:00:00",
+          "t": 26,
+          "hu": 93,
           "weather_desc": "Hujan Ringan",
           "ws": 9.3,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-10 21:00:00",
+          "local_datetime": "2026-12-10 20:00:00",
           "t": 24,
           "hu": 97,
-          "weather_desc": "Berawan",
+          "weather_desc": "Cerah Berawan",
           "ws": 6.4,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-11 00:00:00",
+          "local_datetime": "2026-12-10 23:00:00",
           "t": 24,
           "hu": 97,
           "weather_desc": "Berawan",
@@ -2512,60 +2352,68 @@
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-11 03:00:00",
-          "t": 23,
+          "local_datetime": "2026-12-11 02:00:00",
+          "t": 24,
           "hu": 97,
-          "weather_desc": "Berawan",
+          "weather_desc": "Cerah Berawan",
           "ws": 2.9,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-11 06:00:00",
+          "local_datetime": "2026-12-11 05:00:00",
           "t": 24,
-          "hu": 96,
-          "weather_desc": "Berawan",
+          "hu": 97,
+          "weather_desc": "Cerah",
           "ws": 2,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 09:00:00",
-          "t": 29,
-          "hu": 76,
-          "weather_desc": "Cerah Berawan",
+          "local_datetime": "2026-12-11 08:00:00",
+          "t": 27,
+          "hu": 82,
+          "weather_desc": "Cerah",
           "ws": 2,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 12:00:00",
-          "t": 31,
-          "hu": 70,
-          "weather_desc": "Cerah Berawan",
-          "ws": 4.7,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-11 15:00:00",
+          "local_datetime": "2026-12-11 11:00:00",
           "t": 30,
-          "hu": 74,
+          "hu": 70,
+          "weather_desc": "Berawan",
+          "ws": 4.7,
+          "wd": "N"
+        },
+        {
+          "local_datetime": "2026-12-11 14:00:00",
+          "t": 30,
+          "hu": 73,
           "weather_desc": "Hujan Ringan",
           "ws": 4.7,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 18:00:00",
-          "t": 26,
-          "hu": 95,
+          "local_datetime": "2026-12-11 17:00:00",
+          "t": 27,
+          "hu": 91,
           "weather_desc": "Hujan Ringan",
           "ws": 10.2,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 21:00:00",
+          "local_datetime": "2026-12-11 20:00:00",
           "t": 25,
-          "hu": 96,
+          "hu": 95,
           "weather_desc": "Cerah Berawan",
           "ws": 10.2,
           "wd": "S"
+        },
+        {
+          "local_datetime": "2026-12-11 23:00:00",
+          "t": 25,
+          "hu": 97,
+          "weather_desc": "Cerah Berawan",
+          "ws": 2.3,
+          "wd": "W"
         }
       ]
     },
@@ -2580,22 +2428,6 @@
       "timezone": "+0700",
       "label": "Kota Palembang / Tiga-puluh-lima Ilir",
       "forecast": [
-        {
-          "local_datetime": "2026-12-09 08:00:00",
-          "t": 29,
-          "hu": 83,
-          "weather_desc": "Berawan",
-          "ws": 2.9,
-          "wd": "SE"
-        },
-        {
-          "local_datetime": "2026-12-09 11:00:00",
-          "t": 31,
-          "hu": 72,
-          "weather_desc": "Berawan",
-          "ws": 5.7,
-          "wd": "NW"
-        },
         {
           "local_datetime": "2026-12-09 14:00:00",
           "t": 26,
@@ -2770,23 +2602,7 @@
       "label": "Kota Padang / Belakang Pondok",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 09:00:00",
-          "t": 28,
-          "hu": 76,
-          "weather_desc": "Berawan",
-          "ws": 4.1,
-          "wd": "W"
-        },
-        {
-          "local_datetime": "2026-12-09 12:00:00",
-          "t": 28,
-          "hu": 79,
-          "weather_desc": "Cerah",
-          "ws": 2.3,
-          "wd": "W"
-        },
-        {
-          "local_datetime": "2026-12-09 15:00:00",
+          "local_datetime": "2026-12-09 14:00:00",
           "t": 28,
           "hu": 80,
           "weather_desc": "Berawan",
@@ -2794,15 +2610,15 @@
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-09 18:00:00",
+          "local_datetime": "2026-12-09 17:00:00",
           "t": 27,
-          "hu": 86,
+          "hu": 84,
           "weather_desc": "Hujan Ringan",
           "ws": 3.1,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-09 21:00:00",
+          "local_datetime": "2026-12-09 20:00:00",
           "t": 27,
           "hu": 85,
           "weather_desc": "Hujan Ringan",
@@ -2810,87 +2626,87 @@
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 00:00:00",
+          "local_datetime": "2026-12-09 23:00:00",
           "t": 27,
-          "hu": 84,
+          "hu": 83,
           "weather_desc": "Berawan",
           "ws": 3.4,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 03:00:00",
+          "local_datetime": "2026-12-10 02:00:00",
           "t": 26,
-          "hu": 85,
+          "hu": 86,
           "weather_desc": "Berawan",
           "ws": 5.3,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 06:00:00",
+          "local_datetime": "2026-12-10 05:00:00",
           "t": 26,
-          "hu": 83,
+          "hu": 84,
           "weather_desc": "Berawan",
           "ws": 4.6,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 09:00:00",
+          "local_datetime": "2026-12-10 08:00:00",
           "t": 28,
-          "hu": 75,
+          "hu": 76,
           "weather_desc": "Cerah",
           "ws": 5.7,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-10 12:00:00",
-          "t": 27,
-          "hu": 85,
+          "local_datetime": "2026-12-10 11:00:00",
+          "t": 28,
+          "hu": 82,
           "weather_desc": "Berawan",
           "ws": 0.8,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 15:00:00",
-          "t": 26,
-          "hu": 90,
+          "local_datetime": "2026-12-10 14:00:00",
+          "t": 27,
+          "hu": 89,
           "weather_desc": "Hujan Ringan",
           "ws": 2.8,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 18:00:00",
+          "local_datetime": "2026-12-10 17:00:00",
           "t": 26,
-          "hu": 90,
+          "hu": 91,
           "weather_desc": "Hujan Ringan",
           "ws": 3.2,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 21:00:00",
+          "local_datetime": "2026-12-10 20:00:00",
           "t": 26,
-          "hu": 88,
+          "hu": 87,
           "weather_desc": "Hujan Ringan",
           "ws": 3.6,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 00:00:00",
+          "local_datetime": "2026-12-10 23:00:00",
           "t": 26,
-          "hu": 89,
+          "hu": 87,
           "weather_desc": "Berawan",
           "ws": 2.4,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 03:00:00",
+          "local_datetime": "2026-12-11 02:00:00",
           "t": 26,
-          "hu": 87,
+          "hu": 88,
           "weather_desc": "Berawan",
           "ws": 1.2,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 06:00:00",
+          "local_datetime": "2026-12-11 05:00:00",
           "t": 26,
           "hu": 86,
           "weather_desc": "Cerah Berawan",
@@ -2898,31 +2714,31 @@
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 09:00:00",
-          "t": 28,
-          "hu": 79,
+          "local_datetime": "2026-12-11 08:00:00",
+          "t": 27,
+          "hu": 81,
           "weather_desc": "Berawan",
           "ws": 2.2,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 12:00:00",
+          "local_datetime": "2026-12-11 11:00:00",
           "t": 28,
-          "hu": 80,
+          "hu": 79,
           "weather_desc": "Berawan",
           "ws": 4.1,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-11 15:00:00",
-          "t": 27,
-          "hu": 85,
+          "local_datetime": "2026-12-11 14:00:00",
+          "t": 28,
+          "hu": 84,
           "weather_desc": "Berawan",
           "ws": 4.1,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-11 18:00:00",
+          "local_datetime": "2026-12-11 17:00:00",
           "t": 27,
           "hu": 87,
           "weather_desc": "Berawan",
@@ -2930,11 +2746,19 @@
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 21:00:00",
+          "local_datetime": "2026-12-11 20:00:00",
           "t": 27,
-          "hu": 85,
+          "hu": 86,
           "weather_desc": "Berawan",
           "ws": 3.2,
+          "wd": "NE"
+        },
+        {
+          "local_datetime": "2026-12-11 23:00:00",
+          "t": 26,
+          "hu": 87,
+          "weather_desc": "Berawan",
+          "ws": 5.2,
           "wd": "NE"
         }
       ]
@@ -2951,119 +2775,103 @@
       "label": "Kota Balikpapan / Manggar",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 10:00:00",
-          "t": 28,
+          "local_datetime": "2026-12-09 15:00:00",
+          "t": 29,
           "hu": 81,
-          "weather_desc": "Berawan",
-          "ws": 11.7,
-          "wd": "NE"
-        },
-        {
-          "local_datetime": "2026-12-09 13:00:00",
-          "t": 30,
-          "hu": 79,
-          "weather_desc": "Cerah Berawan",
-          "ws": 12.2,
-          "wd": "NE"
-        },
-        {
-          "local_datetime": "2026-12-09 16:00:00",
-          "t": 28,
-          "hu": 82,
           "weather_desc": "Cerah Berawan",
           "ws": 15.3,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-09 19:00:00",
-          "t": 27,
-          "hu": 89,
+          "local_datetime": "2026-12-09 18:00:00",
+          "t": 28,
+          "hu": 87,
           "weather_desc": "Cerah Berawan",
           "ws": 10.7,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-09 22:00:00",
+          "local_datetime": "2026-12-09 21:00:00",
           "t": 27,
-          "hu": 92,
-          "weather_desc": "Berawan",
+          "hu": 91,
+          "weather_desc": "Cerah Berawan",
           "ws": 8.7,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 01:00:00",
+          "local_datetime": "2026-12-10 00:00:00",
           "t": 26,
-          "hu": 95,
+          "hu": 94,
           "weather_desc": "Berawan",
           "ws": 10,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 04:00:00",
+          "local_datetime": "2026-12-10 03:00:00",
           "t": 26,
-          "hu": 93,
+          "hu": 94,
           "weather_desc": "Berawan",
           "ws": 7.6,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 07:00:00",
-          "t": 27,
-          "hu": 87,
+          "local_datetime": "2026-12-10 06:00:00",
+          "t": 26,
+          "hu": 90,
           "weather_desc": "Berawan",
           "ws": 8.1,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 10:00:00",
+          "local_datetime": "2026-12-10 09:00:00",
           "t": 28,
           "hu": 80,
-          "weather_desc": "Cerah Berawan",
+          "weather_desc": "Berawan",
           "ws": 11.4,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 13:00:00",
-          "t": 31,
-          "hu": 83,
+          "local_datetime": "2026-12-10 12:00:00",
+          "t": 30,
+          "hu": 86,
           "weather_desc": "Berawan",
           "ws": 13.9,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 16:00:00",
-          "t": 28,
-          "hu": 81,
+          "local_datetime": "2026-12-10 15:00:00",
+          "t": 30,
+          "hu": 80,
           "weather_desc": "Berawan",
           "ws": 11.5,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 19:00:00",
+          "local_datetime": "2026-12-10 18:00:00",
           "t": 28,
-          "hu": 87,
+          "hu": 86,
           "weather_desc": "Berawan",
           "ws": 6.5,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 22:00:00",
-          "t": 27,
-          "hu": 90,
+          "local_datetime": "2026-12-10 21:00:00",
+          "t": 28,
+          "hu": 88,
           "weather_desc": "Berawan",
           "ws": 8.8,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 01:00:00",
+          "local_datetime": "2026-12-11 00:00:00",
           "t": 26,
-          "hu": 94,
+          "hu": 92,
           "weather_desc": "Berawan",
           "ws": 5.9,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 04:00:00",
+          "local_datetime": "2026-12-11 03:00:00",
           "t": 26,
           "hu": 94,
           "weather_desc": "Berawan",
@@ -3071,49 +2879,49 @@
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 07:00:00",
-          "t": 27,
-          "hu": 88,
+          "local_datetime": "2026-12-11 06:00:00",
+          "t": 26,
+          "hu": 92,
           "weather_desc": "Berawan",
           "ws": 10.9,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-11 10:00:00",
+          "local_datetime": "2026-12-11 09:00:00",
           "t": 30,
-          "hu": 78,
+          "hu": 80,
           "weather_desc": "Berawan",
           "ws": 10.9,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-11 13:00:00",
-          "t": 31,
+          "local_datetime": "2026-12-11 12:00:00",
+          "t": 30,
+          "hu": 85,
+          "weather_desc": "Berawan",
+          "ws": 6.8,
+          "wd": "NE"
+        },
+        {
+          "local_datetime": "2026-12-11 15:00:00",
+          "t": 30,
           "hu": 83,
           "weather_desc": "Berawan",
           "ws": 6.8,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 16:00:00",
-          "t": 30,
-          "hu": 83,
-          "weather_desc": "Berawan",
-          "ws": 6.8,
-          "wd": "NE"
-        },
-        {
-          "local_datetime": "2026-12-11 19:00:00",
+          "local_datetime": "2026-12-11 18:00:00",
           "t": 28,
-          "hu": 88,
+          "hu": 86,
           "weather_desc": "Berawan",
           "ws": 4.2,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 22:00:00",
+          "local_datetime": "2026-12-11 21:00:00",
           "t": 27,
-          "hu": 93,
+          "hu": 91,
           "weather_desc": "Berawan",
           "ws": 4.2,
           "wd": "N"
@@ -3132,31 +2940,15 @@
       "label": "Kota Samarinda / Rawa Makmur",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 10:00:00",
-          "t": 30,
-          "hu": 79,
-          "weather_desc": "Berawan",
-          "ws": 7.3,
-          "wd": "NE"
-        },
-        {
-          "local_datetime": "2026-12-09 13:00:00",
-          "t": 31,
-          "hu": 84,
-          "weather_desc": "Udara Kabur",
-          "ws": 11.4,
-          "wd": "NE"
-        },
-        {
-          "local_datetime": "2026-12-09 16:00:00",
+          "local_datetime": "2026-12-09 15:00:00",
           "t": 28,
-          "hu": 87,
+          "hu": 88,
           "weather_desc": "Berawan",
           "ws": 1.5,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-09 19:00:00",
+          "local_datetime": "2026-12-09 18:00:00",
           "t": 27,
           "hu": 92,
           "weather_desc": "Berawan",
@@ -3164,15 +2956,15 @@
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-09 22:00:00",
+          "local_datetime": "2026-12-09 21:00:00",
           "t": 26,
           "hu": 95,
-          "weather_desc": "Cerah",
+          "weather_desc": "Cerah Berawan",
           "ws": 5.6,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 01:00:00",
+          "local_datetime": "2026-12-10 00:00:00",
           "t": 26,
           "hu": 96,
           "weather_desc": "Cerah Berawan",
@@ -3180,7 +2972,7 @@
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 04:00:00",
+          "local_datetime": "2026-12-10 03:00:00",
           "t": 25,
           "hu": 97,
           "weather_desc": "Berawan",
@@ -3188,15 +2980,15 @@
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 07:00:00",
-          "t": 27,
-          "hu": 89,
+          "local_datetime": "2026-12-10 06:00:00",
+          "t": 26,
+          "hu": 95,
           "weather_desc": "Berawan",
           "ws": 6.4,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 10:00:00",
+          "local_datetime": "2026-12-10 09:00:00",
           "t": 30,
           "hu": 78,
           "weather_desc": "Berawan",
@@ -3204,47 +2996,47 @@
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 13:00:00",
-          "t": 30,
-          "hu": 87,
+          "local_datetime": "2026-12-10 12:00:00",
+          "t": 28,
+          "hu": 90,
           "weather_desc": "Hujan Ringan",
           "ws": 3.9,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 16:00:00",
-          "t": 28,
-          "hu": 83,
+          "local_datetime": "2026-12-10 15:00:00",
+          "t": 30,
+          "hu": 82,
           "weather_desc": "Berawan",
           "ws": 6.1,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 19:00:00",
+          "local_datetime": "2026-12-10 18:00:00",
           "t": 27,
-          "hu": 94,
-          "weather_desc": "Cerah Berawan",
+          "hu": 93,
+          "weather_desc": "Berawan",
           "ws": 3,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 22:00:00",
-          "t": 26,
+          "local_datetime": "2026-12-10 21:00:00",
+          "t": 27,
           "hu": 94,
-          "weather_desc": "Berawan",
+          "weather_desc": "Cerah Berawan",
           "ws": 3.6,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 01:00:00",
+          "local_datetime": "2026-12-11 00:00:00",
           "t": 26,
-          "hu": 98,
+          "hu": 97,
           "weather_desc": "Berawan",
           "ws": 3.5,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-11 04:00:00",
+          "local_datetime": "2026-12-11 03:00:00",
           "t": 25,
           "hu": 97,
           "weather_desc": "Berawan",
@@ -3252,50 +3044,50 @@
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 07:00:00",
+          "local_datetime": "2026-12-11 06:00:00",
           "t": 26,
-          "hu": 92,
+          "hu": 95,
           "weather_desc": "Berawan",
           "ws": 5.6,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-11 10:00:00",
+          "local_datetime": "2026-12-11 09:00:00",
           "t": 30,
-          "hu": 77,
+          "hu": 79,
           "weather_desc": "Berawan",
           "ws": 5.6,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-11 13:00:00",
+          "local_datetime": "2026-12-11 12:00:00",
           "t": 30,
+          "hu": 83,
+          "weather_desc": "Berawan",
+          "ws": 8.5,
+          "wd": "E"
+        },
+        {
+          "local_datetime": "2026-12-11 15:00:00",
+          "t": 30,
+          "hu": 82,
+          "weather_desc": "Berawan",
+          "ws": 8.5,
+          "wd": "E"
+        },
+        {
+          "local_datetime": "2026-12-11 18:00:00",
+          "t": 28,
           "hu": 89,
-          "weather_desc": "Berawan",
-          "ws": 8.5,
-          "wd": "E"
-        },
-        {
-          "local_datetime": "2026-12-11 16:00:00",
-          "t": 30,
-          "hu": 81,
-          "weather_desc": "Berawan",
-          "ws": 8.5,
-          "wd": "E"
-        },
-        {
-          "local_datetime": "2026-12-11 19:00:00",
-          "t": 27,
-          "hu": 91,
           "weather_desc": "Cerah Berawan",
           "ws": 2.9,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 22:00:00",
+          "local_datetime": "2026-12-11 21:00:00",
           "t": 26,
-          "hu": 95,
-          "weather_desc": "Cerah",
+          "hu": 94,
+          "weather_desc": "Cerah Berawan",
           "ws": 2.9,
           "wd": "N"
         }
@@ -3313,47 +3105,39 @@
       "label": "Kota Banjarmasin / Mantuil",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 09:00:00",
-          "t": 30,
-          "hu": 70,
-          "weather_desc": "Cerah",
-          "ws": 8,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-09 12:00:00",
-          "t": 33,
-          "hu": 61,
-          "weather_desc": "Cerah",
+          "local_datetime": "2026-12-09 14:00:00",
+          "t": 31,
+          "hu": 68,
+          "weather_desc": "Hujan Ringan",
           "ws": 3.2,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-09 15:00:00",
-          "t": 29,
-          "hu": 85,
+          "local_datetime": "2026-12-09 17:00:00",
+          "t": 26,
+          "hu": 95,
           "weather_desc": "Hujan Ringan",
           "ws": 10.7,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-09 18:00:00",
-          "t": 26,
-          "hu": 95,
+          "local_datetime": "2026-12-09 20:00:00",
+          "t": 25,
+          "hu": 98,
           "weather_desc": "Hujan Ringan",
           "ws": 3.6,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-09 21:00:00",
-          "t": 25,
-          "hu": 98,
-          "weather_desc": "Hujan Ringan",
+          "local_datetime": "2026-12-09 23:00:00",
+          "t": 24,
+          "hu": 97,
+          "weather_desc": "Berawan",
           "ws": 7,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 00:00:00",
+          "local_datetime": "2026-12-10 02:00:00",
           "t": 24,
           "hu": 97,
           "weather_desc": "Berawan",
@@ -3361,124 +3145,124 @@
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 03:00:00",
+          "local_datetime": "2026-12-10 05:00:00",
           "t": 24,
-          "hu": 98,
-          "weather_desc": "Berawan",
+          "hu": 97,
+          "weather_desc": "Cerah Berawan",
           "ws": 6.7,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 06:00:00",
-          "t": 24,
-          "hu": 97,
-          "weather_desc": "Cerah Berawan",
+          "local_datetime": "2026-12-10 08:00:00",
+          "t": 26,
+          "hu": 91,
+          "weather_desc": "Cerah",
           "ws": 4.7,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 09:00:00",
-          "t": 28,
-          "hu": 83,
+          "local_datetime": "2026-12-10 11:00:00",
+          "t": 31,
+          "hu": 71,
           "weather_desc": "Cerah Berawan",
           "ws": 7.3,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 12:00:00",
-          "t": 32,
-          "hu": 67,
-          "weather_desc": "Cerah Berawan",
+          "local_datetime": "2026-12-10 14:00:00",
+          "t": 31,
+          "hu": 70,
+          "weather_desc": "Hujan Ringan",
           "ws": 4.3,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 15:00:00",
-          "t": 28,
-          "hu": 92,
+          "local_datetime": "2026-12-10 17:00:00",
+          "t": 26,
+          "hu": 96,
           "weather_desc": "Hujan Petir",
           "ws": 0.2,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 18:00:00",
+          "local_datetime": "2026-12-10 20:00:00",
           "t": 25,
           "hu": 98,
-          "weather_desc": "Hujan Ringan",
+          "weather_desc": "Udara Kabur",
           "ws": 2.5,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 21:00:00",
+          "local_datetime": "2026-12-10 23:00:00",
           "t": 25,
-          "hu": 98,
+          "hu": 96,
           "weather_desc": "Berawan",
           "ws": 0.2,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 00:00:00",
+          "local_datetime": "2026-12-11 02:00:00",
           "t": 25,
-          "hu": 96,
+          "hu": 97,
           "weather_desc": "Berawan",
           "ws": 2.2,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 03:00:00",
-          "t": 25,
-          "hu": 99,
-          "weather_desc": "Berawan",
+          "local_datetime": "2026-12-11 05:00:00",
+          "t": 24,
+          "hu": 98,
+          "weather_desc": "Cerah Berawan",
           "ws": 1.5,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 06:00:00",
-          "t": 24,
-          "hu": 97,
-          "weather_desc": "Udara Kabur",
-          "ws": 3.4,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-11 09:00:00",
-          "t": 26,
-          "hu": 92,
+          "local_datetime": "2026-12-11 08:00:00",
+          "t": 25,
+          "hu": 96,
           "weather_desc": "Hujan Ringan",
           "ws": 3.4,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 12:00:00",
-          "t": 30,
-          "hu": 73,
+          "local_datetime": "2026-12-11 11:00:00",
+          "t": 29,
+          "hu": 77,
           "weather_desc": "Hujan Ringan",
           "ws": 2,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 15:00:00",
-          "t": 28,
-          "hu": 86,
+          "local_datetime": "2026-12-11 14:00:00",
+          "t": 30,
+          "hu": 74,
           "weather_desc": "Cerah Berawan",
           "ws": 2,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 18:00:00",
+          "local_datetime": "2026-12-11 17:00:00",
           "t": 27,
-          "hu": 94,
+          "hu": 90,
           "weather_desc": "Berawan",
           "ws": 2.6,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 21:00:00",
+          "local_datetime": "2026-12-11 20:00:00",
           "t": 26,
-          "hu": 97,
-          "weather_desc": "Cerah Berawan",
+          "hu": 96,
+          "weather_desc": "Berawan",
           "ws": 2.6,
           "wd": "E"
+        },
+        {
+          "local_datetime": "2026-12-11 23:00:00",
+          "t": 26,
+          "hu": 97,
+          "weather_desc": "Berawan",
+          "ws": 0.6,
+          "wd": "NW"
         }
       ]
     },
@@ -3494,47 +3278,31 @@
       "label": "Kota Manado / Molas",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 10:00:00",
-          "t": 29,
-          "hu": 76,
-          "weather_desc": "Cerah Berawan",
-          "ws": 6.1,
-          "wd": "NW"
-        },
-        {
-          "local_datetime": "2026-12-09 13:00:00",
-          "t": 29,
-          "hu": 79,
-          "weather_desc": "Berawan",
-          "ws": 5.4,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-09 16:00:00",
+          "local_datetime": "2026-12-09 15:00:00",
           "t": 28,
-          "hu": 84,
+          "hu": 81,
           "weather_desc": "Hujan Ringan",
           "ws": 3.2,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-09 19:00:00",
+          "local_datetime": "2026-12-09 18:00:00",
           "t": 26,
-          "hu": 92,
+          "hu": 91,
           "weather_desc": "Cerah Berawan",
           "ws": 1.6,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-09 22:00:00",
-          "t": 24,
-          "hu": 94,
+          "local_datetime": "2026-12-09 21:00:00",
+          "t": 25,
+          "hu": 95,
           "weather_desc": "Hujan Ringan",
           "ws": 4.4,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 01:00:00",
+          "local_datetime": "2026-12-10 00:00:00",
           "t": 24,
           "hu": 94,
           "weather_desc": "Cerah Berawan",
@@ -3542,31 +3310,31 @@
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 04:00:00",
+          "local_datetime": "2026-12-10 03:00:00",
           "t": 24,
-          "hu": 97,
+          "hu": 95,
           "weather_desc": "Cerah Berawan",
           "ws": 2.7,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 07:00:00",
-          "t": 27,
-          "hu": 86,
+          "local_datetime": "2026-12-10 06:00:00",
+          "t": 26,
+          "hu": 90,
           "weather_desc": "Cerah Berawan",
           "ws": 2.7,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 10:00:00",
+          "local_datetime": "2026-12-10 09:00:00",
           "t": 29,
-          "hu": 74,
+          "hu": 78,
           "weather_desc": "Cerah Berawan",
           "ws": 8.6,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 13:00:00",
+          "local_datetime": "2026-12-10 12:00:00",
           "t": 29,
           "hu": 77,
           "weather_desc": "Cerah Berawan",
@@ -3574,15 +3342,15 @@
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 16:00:00",
-          "t": 27,
-          "hu": 84,
+          "local_datetime": "2026-12-10 15:00:00",
+          "t": 28,
+          "hu": 81,
           "weather_desc": "Cerah Berawan",
           "ws": 2.8,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 19:00:00",
+          "local_datetime": "2026-12-10 18:00:00",
           "t": 26,
           "hu": 90,
           "weather_desc": "Cerah Berawan",
@@ -3590,15 +3358,15 @@
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 22:00:00",
+          "local_datetime": "2026-12-10 21:00:00",
           "t": 25,
-          "hu": 94,
-          "weather_desc": "Cerah Berawan",
+          "hu": 92,
+          "weather_desc": "Cerah",
           "ws": 2.2,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 01:00:00",
+          "local_datetime": "2026-12-11 00:00:00",
           "t": 24,
           "hu": 94,
           "weather_desc": "Hujan Ringan",
@@ -3606,57 +3374,57 @@
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 04:00:00",
+          "local_datetime": "2026-12-11 03:00:00",
           "t": 24,
-          "hu": 94,
+          "hu": 93,
           "weather_desc": "Cerah",
           "ws": 5.6,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 07:00:00",
-          "t": 27,
-          "hu": 85,
+          "local_datetime": "2026-12-11 06:00:00",
+          "t": 26,
+          "hu": 91,
           "weather_desc": "Cerah",
           "ws": 4.6,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 10:00:00",
-          "t": 30,
-          "hu": 74,
+          "local_datetime": "2026-12-11 09:00:00",
+          "t": 29,
+          "hu": 76,
           "weather_desc": "Cerah Berawan",
           "ws": 4.6,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 13:00:00",
+          "local_datetime": "2026-12-11 12:00:00",
           "t": 30,
           "hu": 70,
-          "weather_desc": "Cerah Berawan",
-          "ws": 6.2,
-          "wd": "NE"
-        },
-        {
-          "local_datetime": "2026-12-11 16:00:00",
-          "t": 29,
-          "hu": 74,
           "weather_desc": "Cerah",
           "ws": 6.2,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 19:00:00",
-          "t": 26,
-          "hu": 85,
+          "local_datetime": "2026-12-11 15:00:00",
+          "t": 30,
+          "hu": 68,
+          "weather_desc": "Cerah",
+          "ws": 6.2,
+          "wd": "NE"
+        },
+        {
+          "local_datetime": "2026-12-11 18:00:00",
+          "t": 27,
+          "hu": 82,
           "weather_desc": "Cerah",
           "ws": 5.8,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 22:00:00",
+          "local_datetime": "2026-12-11 21:00:00",
           "t": 26,
-          "hu": 90,
+          "hu": 88,
           "weather_desc": "Cerah",
           "ws": 5.8,
           "wd": "E"
@@ -3675,55 +3443,39 @@
       "label": "Kota Ternate / Jambula",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 11:00:00",
-          "t": 30,
-          "hu": 70,
-          "weather_desc": "Cerah",
-          "ws": 10.7,
-          "wd": "W"
-        },
-        {
-          "local_datetime": "2026-12-09 14:00:00",
-          "t": 29,
-          "hu": 74,
-          "weather_desc": "Hujan Ringan",
-          "ws": 10.5,
-          "wd": "W"
-        },
-        {
-          "local_datetime": "2026-12-09 17:00:00",
+          "local_datetime": "2026-12-09 16:00:00",
           "t": 28,
-          "hu": 77,
+          "hu": 76,
           "weather_desc": "Hujan Ringan",
           "ws": 3.7,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-09 20:00:00",
+          "local_datetime": "2026-12-09 19:00:00",
           "t": 28,
-          "hu": 80,
+          "hu": 79,
           "weather_desc": "Cerah Berawan",
           "ws": 5.2,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-09 23:00:00",
+          "local_datetime": "2026-12-09 22:00:00",
           "t": 27,
-          "hu": 86,
-          "weather_desc": "Cerah",
+          "hu": 84,
+          "weather_desc": "Cerah Berawan",
           "ws": 9.2,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 02:00:00",
+          "local_datetime": "2026-12-10 01:00:00",
           "t": 27,
-          "hu": 87,
+          "hu": 88,
           "weather_desc": "Berawan",
           "ws": 9.1,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 05:00:00",
+          "local_datetime": "2026-12-10 04:00:00",
           "t": 26,
           "hu": 88,
           "weather_desc": "Cerah Berawan",
@@ -3731,31 +3483,31 @@
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 08:00:00",
+          "local_datetime": "2026-12-10 07:00:00",
           "t": 28,
-          "hu": 76,
-          "weather_desc": "Cerah",
+          "hu": 81,
+          "weather_desc": "Cerah Berawan",
           "ws": 9.5,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 11:00:00",
+          "local_datetime": "2026-12-10 10:00:00",
           "t": 30,
-          "hu": 66,
-          "weather_desc": "Cerah Berawan",
+          "hu": 68,
+          "weather_desc": "Cerah",
           "ws": 5.9,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 14:00:00",
+          "local_datetime": "2026-12-10 13:00:00",
           "t": 29,
-          "hu": 74,
+          "hu": 70,
           "weather_desc": "Hujan Ringan",
           "ws": 10.7,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 17:00:00",
+          "local_datetime": "2026-12-10 16:00:00",
           "t": 27,
           "hu": 81,
           "weather_desc": "Hujan Ringan",
@@ -3763,31 +3515,31 @@
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 20:00:00",
+          "local_datetime": "2026-12-10 19:00:00",
           "t": 27,
           "hu": 83,
-          "weather_desc": "Cerah Berawan",
+          "weather_desc": "Cerah",
           "ws": 7.2,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 23:00:00",
-          "t": 26,
-          "hu": 87,
+          "local_datetime": "2026-12-10 22:00:00",
+          "t": 27,
+          "hu": 86,
           "weather_desc": "Berawan",
           "ws": 7.4,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 02:00:00",
+          "local_datetime": "2026-12-11 01:00:00",
           "t": 26,
-          "hu": 92,
-          "weather_desc": "Cerah Berawan",
+          "hu": 91,
+          "weather_desc": "Berawan",
           "ws": 9.4,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 05:00:00",
+          "local_datetime": "2026-12-11 04:00:00",
           "t": 26,
           "hu": 92,
           "weather_desc": "Cerah Berawan",
@@ -3795,49 +3547,49 @@
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 08:00:00",
-          "t": 28,
-          "hu": 79,
-          "weather_desc": "Berawan",
+          "local_datetime": "2026-12-11 07:00:00",
+          "t": 27,
+          "hu": 84,
+          "weather_desc": "Cerah Berawan",
           "ws": 8.4,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 11:00:00",
+          "local_datetime": "2026-12-11 10:00:00",
           "t": 30,
-          "hu": 67,
+          "hu": 68,
           "weather_desc": "Cerah",
           "ws": 8.4,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 14:00:00",
+          "local_datetime": "2026-12-11 13:00:00",
           "t": 29,
-          "hu": 75,
+          "hu": 74,
           "weather_desc": "Cerah",
           "ws": 7.6,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-11 17:00:00",
+          "local_datetime": "2026-12-11 16:00:00",
           "t": 28,
-          "hu": 77,
+          "hu": 76,
           "weather_desc": "Cerah",
           "ws": 7.6,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-11 20:00:00",
+          "local_datetime": "2026-12-11 19:00:00",
           "t": 28,
-          "hu": 81,
+          "hu": 80,
           "weather_desc": "Cerah",
           "ws": 5.1,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 23:00:00",
+          "local_datetime": "2026-12-11 22:00:00",
           "t": 27,
-          "hu": 88,
+          "hu": 86,
           "weather_desc": "Cerah",
           "ws": 5.1,
           "wd": "N"
@@ -3856,31 +3608,15 @@
       "label": "Kota Jayapura / Gurabesi",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 11:00:00",
-          "t": 27,
-          "hu": 83,
-          "weather_desc": "Cerah Berawan",
-          "ws": 5.6,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-09 14:00:00",
+          "local_datetime": "2026-12-09 16:00:00",
           "t": 26,
-          "hu": 88,
-          "weather_desc": "Hujan Ringan",
-          "ws": 5.6,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-09 17:00:00",
-          "t": 25,
-          "hu": 92,
+          "hu": 89,
           "weather_desc": "Cerah Berawan",
           "ws": 5.2,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-09 20:00:00",
+          "local_datetime": "2026-12-09 19:00:00",
           "t": 25,
           "hu": 92,
           "weather_desc": "Cerah Berawan",
@@ -3888,79 +3624,79 @@
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-09 23:00:00",
+          "local_datetime": "2026-12-09 22:00:00",
           "t": 24,
-          "hu": 94,
-          "weather_desc": "Cerah Berawan",
+          "hu": 93,
+          "weather_desc": "Berawan",
           "ws": 2.6,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 02:00:00",
-          "t": 23,
-          "hu": 98,
+          "local_datetime": "2026-12-10 01:00:00",
+          "t": 24,
+          "hu": 96,
           "weather_desc": "Cerah Berawan",
           "ws": 6.3,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 05:00:00",
+          "local_datetime": "2026-12-10 04:00:00",
           "t": 24,
-          "hu": 96,
+          "hu": 97,
           "weather_desc": "Cerah Berawan",
           "ws": 5.1,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-10 08:00:00",
+          "local_datetime": "2026-12-10 07:00:00",
           "t": 26,
-          "hu": 82,
+          "hu": 85,
           "weather_desc": "Cerah Berawan",
           "ws": 5.8,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 11:00:00",
+          "local_datetime": "2026-12-10 10:00:00",
           "t": 27,
-          "hu": 83,
+          "hu": 84,
           "weather_desc": "Cerah Berawan",
           "ws": 10.5,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 14:00:00",
+          "local_datetime": "2026-12-10 13:00:00",
           "t": 27,
           "hu": 79,
-          "weather_desc": "Cerah Berawan",
+          "weather_desc": "Cerah",
           "ws": 10.6,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 17:00:00",
-          "t": 25,
-          "hu": 91,
-          "weather_desc": "Cerah Berawan",
+          "local_datetime": "2026-12-10 16:00:00",
+          "t": 26,
+          "hu": 87,
+          "weather_desc": "Berawan",
           "ws": 7.6,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-10 20:00:00",
+          "local_datetime": "2026-12-10 19:00:00",
           "t": 24,
-          "hu": 96,
-          "weather_desc": "Cerah Berawan",
+          "hu": 94,
+          "weather_desc": "Berawan",
           "ws": 4.3,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-10 23:00:00",
+          "local_datetime": "2026-12-10 22:00:00",
           "t": 24,
-          "hu": 97,
+          "hu": 96,
           "weather_desc": "Cerah Berawan",
           "ws": 1.5,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 02:00:00",
+          "local_datetime": "2026-12-11 01:00:00",
           "t": 24,
           "hu": 98,
           "weather_desc": "Cerah Berawan",
@@ -3968,57 +3704,57 @@
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 05:00:00",
+          "local_datetime": "2026-12-11 04:00:00",
           "t": 24,
-          "hu": 95,
+          "hu": 98,
           "weather_desc": "Cerah Berawan",
           "ws": 3.1,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 08:00:00",
+          "local_datetime": "2026-12-11 07:00:00",
           "t": 26,
-          "hu": 85,
+          "hu": 88,
           "weather_desc": "Cerah Berawan",
           "ws": 5.7,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 11:00:00",
+          "local_datetime": "2026-12-11 10:00:00",
+          "t": 26,
+          "hu": 86,
+          "weather_desc": "Berawan",
+          "ws": 5.7,
+          "wd": "NE"
+        },
+        {
+          "local_datetime": "2026-12-11 13:00:00",
+          "t": 27,
+          "hu": 83,
+          "weather_desc": "Cerah Berawan",
+          "ws": 11,
+          "wd": "NW"
+        },
+        {
+          "local_datetime": "2026-12-11 16:00:00",
           "t": 26,
           "hu": 87,
           "weather_desc": "Berawan",
-          "ws": 5.7,
-          "wd": "NE"
-        },
-        {
-          "local_datetime": "2026-12-11 14:00:00",
-          "t": 27,
-          "hu": 84,
-          "weather_desc": "Cerah Berawan",
           "ws": 11,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-11 17:00:00",
-          "t": 25,
-          "hu": 92,
-          "weather_desc": "Berawan",
-          "ws": 11,
-          "wd": "NW"
-        },
-        {
-          "local_datetime": "2026-12-11 20:00:00",
+          "local_datetime": "2026-12-11 19:00:00",
           "t": 25,
           "hu": 93,
-          "weather_desc": "Cerah Berawan",
+          "weather_desc": "Berawan",
           "ws": 1.4,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-11 23:00:00",
+          "local_datetime": "2026-12-11 22:00:00",
           "t": 24,
-          "hu": 95,
+          "hu": 94,
           "weather_desc": "Berawan",
           "ws": 1.4,
           "wd": "SW"
@@ -4037,23 +3773,7 @@
       "label": "Kota Bengkulu / Pagar Dewa",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 09:00:00",
-          "t": 30,
-          "hu": 75,
-          "weather_desc": "Berawan",
-          "ws": 5.1,
-          "wd": "SW"
-        },
-        {
-          "local_datetime": "2026-12-09 12:00:00",
-          "t": 29,
-          "hu": 83,
-          "weather_desc": "Hujan Ringan",
-          "ws": 10.4,
-          "wd": "SW"
-        },
-        {
-          "local_datetime": "2026-12-09 15:00:00",
+          "local_datetime": "2026-12-09 14:00:00",
           "t": 28,
           "hu": 86,
           "weather_desc": "Hujan Sedang",
@@ -4061,7 +3781,7 @@
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-09 18:00:00",
+          "local_datetime": "2026-12-09 17:00:00",
           "t": 25,
           "hu": 98,
           "weather_desc": "Hujan Sedang",
@@ -4069,7 +3789,7 @@
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-09 21:00:00",
+          "local_datetime": "2026-12-09 20:00:00",
           "t": 25,
           "hu": 97,
           "weather_desc": "Hujan Ringan",
@@ -4077,7 +3797,7 @@
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 00:00:00",
+          "local_datetime": "2026-12-09 23:00:00",
           "t": 25,
           "hu": 97,
           "weather_desc": "Berawan",
@@ -4085,31 +3805,31 @@
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 03:00:00",
-          "t": 24,
+          "local_datetime": "2026-12-10 02:00:00",
+          "t": 25,
           "hu": 97,
           "weather_desc": "Berawan",
           "ws": 6,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 06:00:00",
-          "t": 25,
-          "hu": 96,
+          "local_datetime": "2026-12-10 05:00:00",
+          "t": 24,
+          "hu": 97,
           "weather_desc": "Udara Kabur",
           "ws": 6,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 09:00:00",
-          "t": 30,
-          "hu": 72,
+          "local_datetime": "2026-12-10 08:00:00",
+          "t": 29,
+          "hu": 78,
           "weather_desc": "Berawan",
           "ws": 6.9,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-10 12:00:00",
+          "local_datetime": "2026-12-10 11:00:00",
           "t": 29,
           "hu": 83,
           "weather_desc": "Hujan Ringan",
@@ -4117,79 +3837,79 @@
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-10 15:00:00",
-          "t": 27,
-          "hu": 94,
+          "local_datetime": "2026-12-10 14:00:00",
+          "t": 28,
+          "hu": 88,
           "weather_desc": "Hujan Sedang",
           "ws": 4.1,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-10 18:00:00",
+          "local_datetime": "2026-12-10 17:00:00",
           "t": 25,
-          "hu": 98,
+          "hu": 97,
           "weather_desc": "Hujan Lebat",
           "ws": 9.5,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 21:00:00",
+          "local_datetime": "2026-12-10 20:00:00",
           "t": 25,
-          "hu": 95,
+          "hu": 96,
           "weather_desc": "Hujan Sedang",
           "ws": 5.5,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-11 00:00:00",
-          "t": 24,
+          "local_datetime": "2026-12-10 23:00:00",
+          "t": 25,
           "hu": 96,
           "weather_desc": "Berawan",
           "ws": 2.8,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 03:00:00",
+          "local_datetime": "2026-12-11 02:00:00",
           "t": 24,
           "hu": 96,
-          "weather_desc": "Cerah Berawan",
+          "weather_desc": "Berawan",
           "ws": 7.3,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 06:00:00",
-          "t": 25,
-          "hu": 95,
+          "local_datetime": "2026-12-11 05:00:00",
+          "t": 24,
+          "hu": 96,
           "weather_desc": "Cerah Berawan",
           "ws": 4.4,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 09:00:00",
-          "t": 30,
-          "hu": 71,
+          "local_datetime": "2026-12-11 08:00:00",
+          "t": 29,
+          "hu": 78,
           "weather_desc": "Hujan Ringan",
           "ws": 4.4,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 12:00:00",
-          "t": 29,
-          "hu": 82,
+          "local_datetime": "2026-12-11 11:00:00",
+          "t": 30,
+          "hu": 73,
           "weather_desc": "Hujan Ringan",
           "ws": 8.7,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 15:00:00",
-          "t": 26,
-          "hu": 94,
+          "local_datetime": "2026-12-11 14:00:00",
+          "t": 28,
+          "hu": 85,
           "weather_desc": "Hujan Ringan",
           "ws": 8.7,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 18:00:00",
+          "local_datetime": "2026-12-11 17:00:00",
           "t": 26,
           "hu": 97,
           "weather_desc": "Hujan Ringan",
@@ -4197,11 +3917,19 @@
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 21:00:00",
-          "t": 25,
-          "hu": 97,
+          "local_datetime": "2026-12-11 20:00:00",
+          "t": 26,
+          "hu": 96,
           "weather_desc": "Berawan",
           "ws": 1.7,
+          "wd": "NE"
+        },
+        {
+          "local_datetime": "2026-12-11 23:00:00",
+          "t": 25,
+          "hu": 96,
+          "weather_desc": "Berawan",
+          "ws": 3.7,
           "wd": "NE"
         }
       ]
@@ -4218,55 +3946,39 @@
       "label": "Kota Tangerang / Sukarasa",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 09:00:00",
+          "local_datetime": "2026-12-09 14:00:00",
           "t": 31,
-          "hu": 68,
-          "weather_desc": "Berawan",
-          "ws": 3.2,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-09 12:00:00",
-          "t": 33,
-          "hu": 70,
-          "weather_desc": "Hujan Ringan",
-          "ws": 8.5,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-09 15:00:00",
-          "t": 31,
-          "hu": 76,
+          "hu": 78,
           "weather_desc": "Hujan Ringan",
           "ws": 6.8,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-09 18:00:00",
+          "local_datetime": "2026-12-09 17:00:00",
           "t": 28,
-          "hu": 89,
+          "hu": 86,
           "weather_desc": "Berawan",
           "ws": 5.3,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-09 21:00:00",
+          "local_datetime": "2026-12-09 20:00:00",
           "t": 26,
-          "hu": 92,
+          "hu": 91,
           "weather_desc": "Berawan",
           "ws": 4.7,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 00:00:00",
-          "t": 24,
+          "local_datetime": "2026-12-09 23:00:00",
+          "t": 25,
           "hu": 95,
           "weather_desc": "Berawan",
           "ws": 3,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-10 03:00:00",
+          "local_datetime": "2026-12-10 02:00:00",
           "t": 24,
           "hu": 97,
           "weather_desc": "Berawan",
@@ -4274,47 +3986,47 @@
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 06:00:00",
-          "t": 26,
-          "hu": 92,
+          "local_datetime": "2026-12-10 05:00:00",
+          "t": 25,
+          "hu": 97,
           "weather_desc": "Cerah Berawan",
           "ws": 9.7,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 09:00:00",
-          "t": 30,
-          "hu": 69,
+          "local_datetime": "2026-12-10 08:00:00",
+          "t": 29,
+          "hu": 74,
           "weather_desc": "Cerah Berawan",
           "ws": 3.7,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 12:00:00",
-          "t": 33,
-          "hu": 69,
+          "local_datetime": "2026-12-10 11:00:00",
+          "t": 32,
+          "hu": 68,
           "weather_desc": "Cerah Berawan",
           "ws": 7.9,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 15:00:00",
-          "t": 32,
-          "hu": 74,
+          "local_datetime": "2026-12-10 14:00:00",
+          "t": 33,
+          "hu": 71,
           "weather_desc": "Hujan Ringan",
           "ws": 6.4,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 18:00:00",
-          "t": 27,
-          "hu": 95,
+          "local_datetime": "2026-12-10 17:00:00",
+          "t": 28,
+          "hu": 91,
           "weather_desc": "Hujan Ringan",
           "ws": 8.3,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-10 21:00:00",
+          "local_datetime": "2026-12-10 20:00:00",
           "t": 26,
           "hu": 97,
           "weather_desc": "Hujan Ringan",
@@ -4322,7 +4034,7 @@
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 00:00:00",
+          "local_datetime": "2026-12-10 23:00:00",
           "t": 25,
           "hu": 97,
           "weather_desc": "Berawan",
@@ -4330,7 +4042,7 @@
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 03:00:00",
+          "local_datetime": "2026-12-11 02:00:00",
           "t": 24,
           "hu": 98,
           "weather_desc": "Berawan",
@@ -4338,51 +4050,59 @@
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 06:00:00",
-          "t": 26,
-          "hu": 93,
-          "weather_desc": "Cerah Berawan",
+          "local_datetime": "2026-12-11 05:00:00",
+          "t": 25,
+          "hu": 98,
+          "weather_desc": "Berawan",
           "ws": 6.1,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 09:00:00",
-          "t": 32,
-          "hu": 70,
+          "local_datetime": "2026-12-11 08:00:00",
+          "t": 30,
+          "hu": 74,
           "weather_desc": "Hujan Ringan",
           "ws": 6.1,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 12:00:00",
+          "local_datetime": "2026-12-11 11:00:00",
           "t": 33,
-          "hu": 71,
+          "hu": 69,
           "weather_desc": "Hujan Ringan",
           "ws": 8.6,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-11 15:00:00",
-          "t": 29,
-          "hu": 86,
+          "local_datetime": "2026-12-11 14:00:00",
+          "t": 32,
+          "hu": 73,
           "weather_desc": "Hujan Ringan",
           "ws": 8.6,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-11 18:00:00",
-          "t": 27,
-          "hu": 92,
+          "local_datetime": "2026-12-11 17:00:00",
+          "t": 28,
+          "hu": 90,
           "weather_desc": "Hujan Ringan",
           "ws": 6.6,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 21:00:00",
+          "local_datetime": "2026-12-11 20:00:00",
           "t": 26,
-          "hu": 93,
-          "weather_desc": "Berawan",
+          "hu": 94,
+          "weather_desc": "Cerah Berawan",
           "ws": 6.6,
+          "wd": "SE"
+        },
+        {
+          "local_datetime": "2026-12-11 23:00:00",
+          "t": 24,
+          "hu": 94,
+          "weather_desc": "Berawan",
+          "ws": 8.1,
           "wd": "SE"
         }
       ]
@@ -4399,55 +4119,39 @@
       "label": "Kota Cilegon / Cibeber",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 09:00:00",
-          "t": 31,
-          "hu": 64,
-          "weather_desc": "Berawan",
-          "ws": 7.9,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-09 12:00:00",
-          "t": 33,
-          "hu": 63,
-          "weather_desc": "Berawan",
-          "ws": 16.9,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-09 15:00:00",
-          "t": 30,
-          "hu": 81,
+          "local_datetime": "2026-12-09 14:00:00",
+          "t": 32,
+          "hu": 71,
           "weather_desc": "Hujan Ringan",
           "ws": 8.7,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-09 18:00:00",
+          "local_datetime": "2026-12-09 17:00:00",
           "t": 28,
-          "hu": 92,
+          "hu": 90,
           "weather_desc": "Berawan",
           "ws": 5.1,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-09 21:00:00",
+          "local_datetime": "2026-12-09 20:00:00",
           "t": 26,
-          "hu": 97,
+          "hu": 96,
           "weather_desc": "Berawan",
           "ws": 4.8,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 00:00:00",
-          "t": 24,
+          "local_datetime": "2026-12-09 23:00:00",
+          "t": 25,
           "hu": 98,
           "weather_desc": "Berawan",
           "ws": 4.5,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 03:00:00",
+          "local_datetime": "2026-12-10 02:00:00",
           "t": 24,
           "hu": 96,
           "weather_desc": "Berawan",
@@ -4455,47 +4159,47 @@
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 06:00:00",
-          "t": 26,
-          "hu": 95,
+          "local_datetime": "2026-12-10 05:00:00",
+          "t": 25,
+          "hu": 98,
           "weather_desc": "Hujan Ringan",
           "ws": 6.6,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 09:00:00",
-          "t": 30,
-          "hu": 70,
+          "local_datetime": "2026-12-10 08:00:00",
+          "t": 29,
+          "hu": 76,
           "weather_desc": "Berawan",
           "ws": 8,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 12:00:00",
+          "local_datetime": "2026-12-10 11:00:00",
           "t": 33,
-          "hu": 70,
+          "hu": 68,
           "weather_desc": "Cerah Berawan",
           "ws": 12.1,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 15:00:00",
-          "t": 30,
-          "hu": 71,
-          "weather_desc": "Berawan",
+          "local_datetime": "2026-12-10 14:00:00",
+          "t": 32,
+          "hu": 70,
+          "weather_desc": "Cerah Berawan",
           "ws": 8.5,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 18:00:00",
-          "t": 27,
-          "hu": 93,
+          "local_datetime": "2026-12-10 17:00:00",
+          "t": 28,
+          "hu": 84,
           "weather_desc": "Berawan",
           "ws": 12.2,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 21:00:00",
+          "local_datetime": "2026-12-10 20:00:00",
           "t": 26,
           "hu": 92,
           "weather_desc": "Berawan",
@@ -4503,15 +4207,15 @@
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 00:00:00",
-          "t": 24,
-          "hu": 96,
+          "local_datetime": "2026-12-10 23:00:00",
+          "t": 25,
+          "hu": 95,
           "weather_desc": "Berawan",
           "ws": 5.9,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 03:00:00",
+          "local_datetime": "2026-12-11 02:00:00",
           "t": 24,
           "hu": 96,
           "weather_desc": "Berawan",
@@ -4519,51 +4223,59 @@
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 06:00:00",
-          "t": 26,
-          "hu": 84,
+          "local_datetime": "2026-12-11 05:00:00",
+          "t": 24,
+          "hu": 95,
           "weather_desc": "Berawan",
           "ws": 6.5,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 09:00:00",
-          "t": 33,
-          "hu": 66,
+          "local_datetime": "2026-12-11 08:00:00",
+          "t": 31,
+          "hu": 70,
           "weather_desc": "Hujan Ringan",
           "ws": 6.5,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 12:00:00",
+          "local_datetime": "2026-12-11 11:00:00",
           "t": 33,
+          "hu": 74,
+          "weather_desc": "Hujan Ringan",
+          "ws": 6.5,
+          "wd": "SW"
+        },
+        {
+          "local_datetime": "2026-12-11 14:00:00",
+          "t": 32,
           "hu": 78,
-          "weather_desc": "Hujan Ringan",
+          "weather_desc": "Cerah Berawan",
           "ws": 6.5,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-11 15:00:00",
-          "t": 30,
-          "hu": 83,
-          "weather_desc": "Berawan",
-          "ws": 6.5,
-          "wd": "SW"
-        },
-        {
-          "local_datetime": "2026-12-11 18:00:00",
-          "t": 28,
-          "hu": 89,
+          "local_datetime": "2026-12-11 17:00:00",
+          "t": 29,
+          "hu": 84,
           "weather_desc": "Berawan",
           "ws": 11.5,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 21:00:00",
+          "local_datetime": "2026-12-11 20:00:00",
           "t": 26,
           "hu": 94,
           "weather_desc": "Berawan",
           "ws": 11.5,
+          "wd": "SE"
+        },
+        {
+          "local_datetime": "2026-12-11 23:00:00",
+          "t": 25,
+          "hu": 95,
+          "weather_desc": "Berawan",
+          "ws": 10.5,
           "wd": "SE"
         }
       ]
@@ -4580,55 +4292,39 @@
       "label": "Kota Serang / Serang",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 09:00:00",
-          "t": 30,
-          "hu": 66,
-          "weather_desc": "Berawan",
-          "ws": 8.1,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-09 12:00:00",
-          "t": 34,
-          "hu": 68,
-          "weather_desc": "Hujan Ringan",
-          "ws": 14.4,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-09 15:00:00",
-          "t": 30,
-          "hu": 88,
+          "local_datetime": "2026-12-09 14:00:00",
+          "t": 32,
+          "hu": 78,
           "weather_desc": "Hujan Ringan",
           "ws": 12.9,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-09 18:00:00",
+          "local_datetime": "2026-12-09 17:00:00",
           "t": 28,
-          "hu": 95,
+          "hu": 93,
           "weather_desc": "Berawan",
           "ws": 4,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-09 21:00:00",
-          "t": 25,
+          "local_datetime": "2026-12-09 20:00:00",
+          "t": 26,
           "hu": 98,
           "weather_desc": "Berawan",
           "ws": 6.2,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 00:00:00",
+          "local_datetime": "2026-12-09 23:00:00",
           "t": 24,
-          "hu": 98,
+          "hu": 99,
           "weather_desc": "Berawan",
           "ws": 3.3,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-10 03:00:00",
+          "local_datetime": "2026-12-10 02:00:00",
           "t": 24,
           "hu": 95,
           "weather_desc": "Berawan",
@@ -4636,47 +4332,47 @@
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 06:00:00",
-          "t": 27,
-          "hu": 95,
-          "weather_desc": "Cerah Berawan",
+          "local_datetime": "2026-12-10 05:00:00",
+          "t": 25,
+          "hu": 98,
+          "weather_desc": "Berawan",
           "ws": 9.7,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 09:00:00",
-          "t": 30,
-          "hu": 71,
+          "local_datetime": "2026-12-10 08:00:00",
+          "t": 29,
+          "hu": 76,
           "weather_desc": "Berawan",
           "ws": 4.7,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 12:00:00",
+          "local_datetime": "2026-12-10 11:00:00",
           "t": 33,
-          "hu": 74,
-          "weather_desc": "Cerah Berawan",
+          "hu": 69,
+          "weather_desc": "Berawan",
           "ws": 10.6,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 15:00:00",
-          "t": 31,
-          "hu": 79,
-          "weather_desc": "Berawan",
+          "local_datetime": "2026-12-10 14:00:00",
+          "t": 32,
+          "hu": 74,
+          "weather_desc": "Cerah Berawan",
           "ws": 9.3,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 18:00:00",
-          "t": 27,
+          "local_datetime": "2026-12-10 17:00:00",
+          "t": 28,
           "hu": 95,
           "weather_desc": "Hujan Ringan",
           "ws": 15.5,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 21:00:00",
+          "local_datetime": "2026-12-10 20:00:00",
           "t": 26,
           "hu": 95,
           "weather_desc": "Berawan",
@@ -4684,15 +4380,15 @@
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-11 00:00:00",
-          "t": 24,
+          "local_datetime": "2026-12-10 23:00:00",
+          "t": 25,
           "hu": 96,
           "weather_desc": "Berawan",
           "ws": 5.1,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 03:00:00",
+          "local_datetime": "2026-12-11 02:00:00",
           "t": 24,
           "hu": 96,
           "weather_desc": "Berawan",
@@ -4700,52 +4396,60 @@
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 06:00:00",
-          "t": 27,
-          "hu": 91,
+          "local_datetime": "2026-12-11 05:00:00",
+          "t": 25,
+          "hu": 95,
           "weather_desc": "Berawan",
           "ws": 7.2,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 09:00:00",
-          "t": 34,
-          "hu": 69,
+          "local_datetime": "2026-12-11 08:00:00",
+          "t": 32,
+          "hu": 74,
           "weather_desc": "Hujan Ringan",
           "ws": 7.2,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 12:00:00",
-          "t": 33,
-          "hu": 88,
+          "local_datetime": "2026-12-11 11:00:00",
+          "t": 35,
+          "hu": 70,
           "weather_desc": "Hujan Ringan",
           "ws": 6.7,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-11 15:00:00",
+          "local_datetime": "2026-12-11 14:00:00",
           "t": 31,
-          "hu": 83,
+          "hu": 85,
           "weather_desc": "Berawan",
           "ws": 6.7,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-11 18:00:00",
-          "t": 27,
-          "hu": 93,
+          "local_datetime": "2026-12-11 17:00:00",
+          "t": 29,
+          "hu": 90,
           "weather_desc": "Berawan",
           "ws": 12.6,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 21:00:00",
+          "local_datetime": "2026-12-11 20:00:00",
           "t": 26,
           "hu": 96,
           "weather_desc": "Berawan",
           "ws": 12.6,
           "wd": "SE"
+        },
+        {
+          "local_datetime": "2026-12-11 23:00:00",
+          "t": 25,
+          "hu": 96,
+          "weather_desc": "Berawan",
+          "ws": 6.7,
+          "wd": "S"
         }
       ]
     },
@@ -4761,39 +4465,23 @@
       "label": "Kota Tangerang Selatan / Ciater",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 09:00:00",
-          "t": 31,
-          "hu": 67,
-          "weather_desc": "Berawan",
-          "ws": 3.6,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-09 12:00:00",
-          "t": 33,
-          "hu": 71,
-          "weather_desc": "Hujan Ringan",
-          "ws": 7.3,
-          "wd": "NE"
-        },
-        {
-          "local_datetime": "2026-12-09 15:00:00",
+          "local_datetime": "2026-12-09 14:00:00",
           "t": 30,
-          "hu": 82,
+          "hu": 85,
           "weather_desc": "Hujan Ringan",
           "ws": 5.1,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-09 18:00:00",
-          "t": 27,
-          "hu": 90,
+          "local_datetime": "2026-12-09 17:00:00",
+          "t": 28,
+          "hu": 87,
           "weather_desc": "Hujan Ringan",
           "ws": 5,
           "wd": "SW"
         },
         {
-          "local_datetime": "2026-12-09 21:00:00",
+          "local_datetime": "2026-12-09 20:00:00",
           "t": 26,
           "hu": 93,
           "weather_desc": "Berawan",
@@ -4801,15 +4489,15 @@
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 00:00:00",
-          "t": 24,
-          "hu": 96,
+          "local_datetime": "2026-12-09 23:00:00",
+          "t": 25,
+          "hu": 95,
           "weather_desc": "Berawan",
           "ws": 2,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 03:00:00",
+          "local_datetime": "2026-12-10 02:00:00",
           "t": 24,
           "hu": 98,
           "weather_desc": "Berawan",
@@ -4817,55 +4505,55 @@
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 06:00:00",
-          "t": 27,
-          "hu": 90,
-          "weather_desc": "Cerah Berawan",
+          "local_datetime": "2026-12-10 05:00:00",
+          "t": 25,
+          "hu": 95,
+          "weather_desc": "Berawan",
           "ws": 3.2,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 09:00:00",
-          "t": 30,
-          "hu": 70,
-          "weather_desc": "Cerah Berawan",
+          "local_datetime": "2026-12-10 08:00:00",
+          "t": 29,
+          "hu": 75,
+          "weather_desc": "Berawan",
           "ws": 3.9,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 12:00:00",
+          "local_datetime": "2026-12-10 11:00:00",
           "t": 33,
-          "hu": 69,
+          "hu": 67,
           "weather_desc": "Hujan Ringan",
           "ws": 7.9,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 15:00:00",
-          "t": 30,
-          "hu": 84,
+          "local_datetime": "2026-12-10 14:00:00",
+          "t": 32,
+          "hu": 76,
           "weather_desc": "Hujan Ringan",
           "ws": 6.3,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 18:00:00",
+          "local_datetime": "2026-12-10 17:00:00",
           "t": 27,
-          "hu": 97,
+          "hu": 95,
           "weather_desc": "Hujan Ringan",
           "ws": 5.3,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-10 21:00:00",
-          "t": 25,
+          "local_datetime": "2026-12-10 20:00:00",
+          "t": 26,
           "hu": 97,
           "weather_desc": "Hujan Ringan",
           "ws": 2.1,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 00:00:00",
+          "local_datetime": "2026-12-10 23:00:00",
           "t": 25,
           "hu": 98,
           "weather_desc": "Berawan",
@@ -4873,60 +4561,68 @@
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 03:00:00",
+          "local_datetime": "2026-12-11 02:00:00",
           "t": 24,
-          "hu": 97,
+          "hu": 98,
           "weather_desc": "Berawan",
           "ws": 4.7,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 06:00:00",
-          "t": 26,
-          "hu": 93,
-          "weather_desc": "Cerah Berawan",
-          "ws": 3.4,
-          "wd": "S"
-        },
-        {
-          "local_datetime": "2026-12-11 09:00:00",
-          "t": 31,
-          "hu": 71,
-          "weather_desc": "Hujan Ringan",
-          "ws": 3.4,
-          "wd": "S"
-        },
-        {
-          "local_datetime": "2026-12-11 12:00:00",
-          "t": 32,
-          "hu": 68,
-          "weather_desc": "Hujan Ringan",
-          "ws": 7.1,
-          "wd": "NW"
-        },
-        {
-          "local_datetime": "2026-12-11 15:00:00",
-          "t": 26,
+          "local_datetime": "2026-12-11 05:00:00",
+          "t": 25,
           "hu": 97,
+          "weather_desc": "Berawan",
+          "ws": 3.4,
+          "wd": "S"
+        },
+        {
+          "local_datetime": "2026-12-11 08:00:00",
+          "t": 30,
+          "hu": 75,
+          "weather_desc": "Hujan Ringan",
+          "ws": 3.4,
+          "wd": "S"
+        },
+        {
+          "local_datetime": "2026-12-11 11:00:00",
+          "t": 32,
+          "hu": 67,
           "weather_desc": "Hujan Ringan",
           "ws": 7.1,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-11 18:00:00",
+          "local_datetime": "2026-12-11 14:00:00",
           "t": 27,
-          "hu": 96,
+          "hu": 90,
+          "weather_desc": "Hujan Ringan",
+          "ws": 7.1,
+          "wd": "NW"
+        },
+        {
+          "local_datetime": "2026-12-11 17:00:00",
+          "t": 27,
+          "hu": 94,
           "weather_desc": "Hujan Ringan",
           "ws": 4.3,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 21:00:00",
+          "local_datetime": "2026-12-11 20:00:00",
           "t": 26,
           "hu": 95,
-          "weather_desc": "Berawan",
+          "weather_desc": "Cerah Berawan",
           "ws": 4.3,
           "wd": "SE"
+        },
+        {
+          "local_datetime": "2026-12-11 23:00:00",
+          "t": 25,
+          "hu": 96,
+          "weather_desc": "Berawan",
+          "ws": 3.2,
+          "wd": "E"
         }
       ]
     },
@@ -4942,39 +4638,23 @@
       "label": "Kota Kupang / Namosain",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 10:00:00",
+          "local_datetime": "2026-12-09 15:00:00",
           "t": 31,
-          "hu": 71,
-          "weather_desc": "Cerah",
-          "ws": 6.9,
-          "wd": "E"
-        },
-        {
-          "local_datetime": "2026-12-09 13:00:00",
-          "t": 34,
-          "hu": 71,
-          "weather_desc": "Cerah",
-          "ws": 6,
-          "wd": "E"
-        },
-        {
-          "local_datetime": "2026-12-09 16:00:00",
-          "t": 29,
-          "hu": 76,
+          "hu": 73,
           "weather_desc": "Cerah",
           "ws": 36.6,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-09 19:00:00",
+          "local_datetime": "2026-12-09 18:00:00",
           "t": 28,
-          "hu": 84,
-          "weather_desc": "Cerah Berawan",
+          "hu": 82,
+          "weather_desc": "Cerah",
           "ws": 2.9,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-09 22:00:00",
+          "local_datetime": "2026-12-09 21:00:00",
           "t": 28,
           "hu": 87,
           "weather_desc": "Cerah",
@@ -4982,7 +4662,7 @@
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 01:00:00",
+          "local_datetime": "2026-12-10 00:00:00",
           "t": 27,
           "hu": 88,
           "weather_desc": "Cerah",
@@ -4990,23 +4670,23 @@
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 04:00:00",
-          "t": 25,
+          "local_datetime": "2026-12-10 03:00:00",
+          "t": 26,
           "hu": 89,
           "weather_desc": "Berawan",
           "ws": 2.9,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 07:00:00",
-          "t": 29,
-          "hu": 75,
+          "local_datetime": "2026-12-10 06:00:00",
+          "t": 28,
+          "hu": 79,
           "weather_desc": "Cerah",
           "ws": 3.9,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 10:00:00",
+          "local_datetime": "2026-12-10 09:00:00",
           "t": 30,
           "hu": 71,
           "weather_desc": "Cerah",
@@ -5014,95 +4694,95 @@
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 13:00:00",
-          "t": 34,
-          "hu": 73,
-          "weather_desc": "Berawan",
+          "local_datetime": "2026-12-10 12:00:00",
+          "t": 32,
+          "hu": 74,
+          "weather_desc": "Cerah Berawan",
           "ws": 5.8,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-10 16:00:00",
-          "t": 28,
-          "hu": 79,
+          "local_datetime": "2026-12-10 15:00:00",
+          "t": 30,
+          "hu": 78,
           "weather_desc": "Berawan",
           "ws": 37,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 19:00:00",
+          "local_datetime": "2026-12-10 18:00:00",
           "t": 28,
-          "hu": 84,
-          "weather_desc": "Cerah",
+          "hu": 83,
+          "weather_desc": "Cerah Berawan",
           "ws": 4.9,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 22:00:00",
+          "local_datetime": "2026-12-10 21:00:00",
           "t": 27,
-          "hu": 84,
-          "weather_desc": "Cerah",
+          "hu": 85,
+          "weather_desc": "Cerah Berawan",
           "ws": 3.4,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 01:00:00",
+          "local_datetime": "2026-12-11 00:00:00",
           "t": 27,
-          "hu": 82,
+          "hu": 83,
           "weather_desc": "Cerah",
           "ws": 1.9,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 04:00:00",
-          "t": 25,
+          "local_datetime": "2026-12-11 03:00:00",
+          "t": 26,
           "hu": 83,
           "weather_desc": "Cerah",
           "ws": 2.5,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 07:00:00",
-          "t": 29,
-          "hu": 72,
-          "weather_desc": "Berawan",
+          "local_datetime": "2026-12-11 06:00:00",
+          "t": 28,
+          "hu": 76,
+          "weather_desc": "Cerah Berawan",
           "ws": 1.4,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 10:00:00",
-          "t": 30,
-          "hu": 78,
+          "local_datetime": "2026-12-11 09:00:00",
+          "t": 32,
+          "hu": 69,
           "weather_desc": "Hujan Ringan",
           "ws": 1.4,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 13:00:00",
-          "t": 34,
-          "hu": 74,
+          "local_datetime": "2026-12-11 12:00:00",
+          "t": 33,
+          "hu": 73,
           "weather_desc": "Hujan Ringan",
           "ws": 36.9,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 16:00:00",
-          "t": 30,
-          "hu": 83,
+          "local_datetime": "2026-12-11 15:00:00",
+          "t": 31,
+          "hu": 82,
           "weather_desc": "Cerah Berawan",
           "ws": 36.9,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 19:00:00",
-          "t": 27,
-          "hu": 86,
+          "local_datetime": "2026-12-11 18:00:00",
+          "t": 28,
+          "hu": 87,
           "weather_desc": "Cerah",
           "ws": 1.4,
           "wd": "SE"
         },
         {
-          "local_datetime": "2026-12-11 22:00:00",
+          "local_datetime": "2026-12-11 21:00:00",
           "t": 26,
           "hu": 88,
           "weather_desc": "Cerah",
@@ -5123,31 +4803,15 @@
       "label": "Kota Gorontalo / Dembe I",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 10:00:00",
-          "t": 31,
-          "hu": 71,
-          "weather_desc": "Berawan",
-          "ws": 2.2,
-          "wd": "W"
-        },
-        {
-          "local_datetime": "2026-12-09 13:00:00",
-          "t": 27,
-          "hu": 91,
-          "weather_desc": "Hujan Ringan",
-          "ws": 4.1,
-          "wd": "NE"
-        },
-        {
-          "local_datetime": "2026-12-09 16:00:00",
+          "local_datetime": "2026-12-09 15:00:00",
           "t": 26,
-          "hu": 94,
+          "hu": 95,
           "weather_desc": "Hujan Ringan",
           "ws": 4.8,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-09 19:00:00",
+          "local_datetime": "2026-12-09 18:00:00",
           "t": 26,
           "hu": 94,
           "weather_desc": "Berawan",
@@ -5155,23 +4819,23 @@
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-09 22:00:00",
+          "local_datetime": "2026-12-09 21:00:00",
           "t": 26,
           "hu": 96,
-          "weather_desc": "Cerah Berawan",
+          "weather_desc": "Berawan",
           "ws": 5.6,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 01:00:00",
+          "local_datetime": "2026-12-10 00:00:00",
           "t": 25,
           "hu": 97,
-          "weather_desc": "Berawan",
+          "weather_desc": "Cerah Berawan",
           "ws": 6.8,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 04:00:00",
+          "local_datetime": "2026-12-10 03:00:00",
           "t": 24,
           "hu": 98,
           "weather_desc": "Udara Kabur",
@@ -5179,39 +4843,39 @@
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 07:00:00",
-          "t": 27,
-          "hu": 91,
+          "local_datetime": "2026-12-10 06:00:00",
+          "t": 26,
+          "hu": 94,
           "weather_desc": "Berawan",
           "ws": 7.1,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-10 10:00:00",
+          "local_datetime": "2026-12-10 09:00:00",
           "t": 30,
-          "hu": 71,
-          "weather_desc": "Berawan",
+          "hu": 73,
+          "weather_desc": "Cerah Berawan",
           "ws": 2.7,
           "wd": "S"
         },
         {
-          "local_datetime": "2026-12-10 13:00:00",
+          "local_datetime": "2026-12-10 12:00:00",
           "t": 27,
-          "hu": 87,
+          "hu": 90,
           "weather_desc": "Hujan Ringan",
           "ws": 6.6,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-10 16:00:00",
-          "t": 27,
-          "hu": 90,
+          "local_datetime": "2026-12-10 15:00:00",
+          "t": 28,
+          "hu": 84,
           "weather_desc": "Hujan Ringan",
           "ws": 5.4,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 19:00:00",
+          "local_datetime": "2026-12-10 18:00:00",
           "t": 26,
           "hu": 93,
           "weather_desc": "Cerah Berawan",
@@ -5219,15 +4883,15 @@
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 22:00:00",
+          "local_datetime": "2026-12-10 21:00:00",
           "t": 26,
-          "hu": 96,
+          "hu": 95,
           "weather_desc": "Cerah Berawan",
           "ws": 6.2,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-11 01:00:00",
+          "local_datetime": "2026-12-11 00:00:00",
           "t": 25,
           "hu": 97,
           "weather_desc": "Udara Kabur",
@@ -5235,7 +4899,7 @@
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-11 04:00:00",
+          "local_datetime": "2026-12-11 03:00:00",
           "t": 24,
           "hu": 97,
           "weather_desc": "Cerah",
@@ -5243,39 +4907,39 @@
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-11 07:00:00",
-          "t": 27,
-          "hu": 90,
+          "local_datetime": "2026-12-11 06:00:00",
+          "t": 25,
+          "hu": 95,
           "weather_desc": "Cerah",
           "ws": 2.5,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 10:00:00",
+          "local_datetime": "2026-12-11 09:00:00",
           "t": 29,
-          "hu": 77,
-          "weather_desc": "Cerah",
+          "hu": 76,
+          "weather_desc": "Cerah Berawan",
           "ws": 2.5,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 13:00:00",
-          "t": 28,
-          "hu": 87,
+          "local_datetime": "2026-12-11 12:00:00",
+          "t": 29,
+          "hu": 81,
           "weather_desc": "Cerah",
           "ws": 5.6,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 16:00:00",
-          "t": 27,
-          "hu": 90,
-          "weather_desc": "Cerah Berawan",
+          "local_datetime": "2026-12-11 15:00:00",
+          "t": 28,
+          "hu": 84,
+          "weather_desc": "Cerah",
           "ws": 5.6,
           "wd": "E"
         },
         {
-          "local_datetime": "2026-12-11 19:00:00",
+          "local_datetime": "2026-12-11 18:00:00",
           "t": 26,
           "hu": 94,
           "weather_desc": "Cerah",
@@ -5283,10 +4947,10 @@
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 22:00:00",
+          "local_datetime": "2026-12-11 21:00:00",
           "t": 26,
-          "hu": 94,
-          "weather_desc": "Cerah",
+          "hu": 93,
+          "weather_desc": "Cerah Berawan",
           "ws": 3.1,
           "wd": "NE"
         }
@@ -5304,55 +4968,39 @@
       "label": "Kota Palangkaraya / Pahandut",
       "forecast": [
         {
-          "local_datetime": "2026-12-09 09:00:00",
-          "t": 29,
-          "hu": 74,
-          "weather_desc": "Cerah Berawan",
-          "ws": 6.4,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-09 12:00:00",
-          "t": 33,
-          "hu": 62,
-          "weather_desc": "Cerah Berawan",
-          "ws": 5.4,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-09 15:00:00",
-          "t": 35,
-          "hu": 82,
+          "local_datetime": "2026-12-09 14:00:00",
+          "t": 36,
+          "hu": 65,
           "weather_desc": "Hujan Ringan",
           "ws": 5.1,
           "wd": "NW"
         },
         {
-          "local_datetime": "2026-12-09 18:00:00",
-          "t": 26,
-          "hu": 98,
+          "local_datetime": "2026-12-09 17:00:00",
+          "t": 29,
+          "hu": 97,
           "weather_desc": "Hujan Ringan",
           "ws": 1.8,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-09 21:00:00",
-          "t": 24,
+          "local_datetime": "2026-12-09 20:00:00",
+          "t": 25,
           "hu": 98,
           "weather_desc": "Hujan Ringan",
           "ws": 3.3,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 00:00:00",
+          "local_datetime": "2026-12-09 23:00:00",
           "t": 24,
-          "hu": 99,
+          "hu": 98,
           "weather_desc": "Cerah Berawan",
           "ws": 2.3,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-10 03:00:00",
+          "local_datetime": "2026-12-10 02:00:00",
           "t": 24,
           "hu": 98,
           "weather_desc": "Cerah Berawan",
@@ -5360,47 +5008,47 @@
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-10 06:00:00",
-          "t": 25,
-          "hu": 93,
+          "local_datetime": "2026-12-10 05:00:00",
+          "t": 24,
+          "hu": 98,
           "weather_desc": "Cerah Berawan",
           "ws": 5.8,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 09:00:00",
-          "t": 29,
-          "hu": 77,
+          "local_datetime": "2026-12-10 08:00:00",
+          "t": 27,
+          "hu": 87,
           "weather_desc": "Cerah Berawan",
           "ws": 3,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 12:00:00",
+          "local_datetime": "2026-12-10 11:00:00",
           "t": 33,
           "hu": 70,
-          "weather_desc": "Cerah Berawan",
+          "weather_desc": "Berawan",
           "ws": 3,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-10 15:00:00",
-          "t": 35,
-          "hu": 85,
+          "local_datetime": "2026-12-10 14:00:00",
+          "t": 34,
+          "hu": 84,
           "weather_desc": "Cerah Berawan",
           "ws": 3.9,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-10 18:00:00",
-          "t": 26,
-          "hu": 99,
+          "local_datetime": "2026-12-10 17:00:00",
+          "t": 29,
+          "hu": 98,
           "weather_desc": "Cerah Berawan",
           "ws": 2.1,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-10 21:00:00",
+          "local_datetime": "2026-12-10 20:00:00",
           "t": 26,
           "hu": 99,
           "weather_desc": "Cerah Berawan",
@@ -5408,68 +5056,76 @@
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 00:00:00",
+          "local_datetime": "2026-12-10 23:00:00",
           "t": 25,
-          "hu": 98,
+          "hu": 99,
           "weather_desc": "Cerah Berawan",
           "ws": 4.2,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 03:00:00",
+          "local_datetime": "2026-12-11 02:00:00",
           "t": 25,
-          "hu": 99,
+          "hu": 97,
           "weather_desc": "Hujan Ringan",
           "ws": 7.1,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 06:00:00",
-          "t": 25,
-          "hu": 96,
+          "local_datetime": "2026-12-11 05:00:00",
+          "t": 24,
+          "hu": 99,
           "weather_desc": "Hujan Ringan",
           "ws": 5.4,
           "wd": "N"
         },
         {
-          "local_datetime": "2026-12-11 09:00:00",
-          "t": 31,
-          "hu": 79,
-          "weather_desc": "Hujan Ringan",
-          "ws": 5.4,
-          "wd": "N"
-        },
-        {
-          "local_datetime": "2026-12-11 12:00:00",
-          "t": 34,
-          "hu": 86,
-          "weather_desc": "Hujan Ringan",
-          "ws": 5.8,
-          "wd": "NE"
-        },
-        {
-          "local_datetime": "2026-12-11 15:00:00",
-          "t": 31,
+          "local_datetime": "2026-12-11 08:00:00",
+          "t": 29,
           "hu": 83,
           "weather_desc": "Hujan Ringan",
+          "ws": 5.4,
+          "wd": "N"
+        },
+        {
+          "local_datetime": "2026-12-11 11:00:00",
+          "t": 34,
+          "hu": 77,
+          "weather_desc": "Hujan Ringan",
           "ws": 5.8,
           "wd": "NE"
         },
         {
-          "local_datetime": "2026-12-11 18:00:00",
-          "t": 26,
-          "hu": 95,
+          "local_datetime": "2026-12-11 14:00:00",
+          "t": 33,
+          "hu": 80,
+          "weather_desc": "Hujan Ringan",
+          "ws": 5.8,
+          "wd": "NE"
+        },
+        {
+          "local_datetime": "2026-12-11 17:00:00",
+          "t": 28,
+          "hu": 93,
           "weather_desc": "Hujan Ringan",
           "ws": 1.2,
           "wd": "W"
         },
         {
-          "local_datetime": "2026-12-11 21:00:00",
+          "local_datetime": "2026-12-11 20:00:00",
           "t": 26,
           "hu": 97,
           "weather_desc": "Cerah Berawan",
           "ws": 1.2,
           "wd": "W"
+        },
+        {
+          "local_datetime": "2026-12-11 23:00:00",
+          "t": 25,
+          "hu": 99,
+          "weather_desc": "Cerah Berawan",
+          "ws": 2.3,
+          "wd": "N"
         }
       ]
     }
